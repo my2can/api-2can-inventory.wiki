@@ -3,7 +3,7 @@
 
 При передаче device_id идет проверка статуса устройства, если такого устройства не существует то оно регистрируется со статусом **deny**
 
-* [Back API Introdution]()
+* [Back API Introdution](/)
 
 ### Resource URL 
 `https://my2can.com/api/v1_ticket.json`
