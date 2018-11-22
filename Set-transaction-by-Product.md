@@ -10,7 +10,7 @@
 * [Back API Introdution](Home)
 
 ### Resource URL
-`https://storencash.com/api/v1_product.json?action=setTransaction`
+`https://my2can.com/api/v1_product.json?action=setTransaction`
 
 ### Resource Information
 * Response formats `JSON`

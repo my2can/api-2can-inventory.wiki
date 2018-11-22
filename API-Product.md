@@ -1,4 +1,4 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](Home)
 * [GET product by ID](#product-by-id)
 * [GET list product](#list-product)
 * [ADD Product](#add-product)
@@ -10,7 +10,7 @@
 
 ## Product by id
 ### Resource URL
-`https://storencash.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -25,7 +25,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_product.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -60,7 +60,7 @@ Cache-Control: no-cache
 ```
 ## List product
 ### Resource URL
-`https://storencash.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -77,7 +77,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_product.json?page=0&limit=100&date=2016-05-06&type=1,2 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -146,7 +146,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## Add product
 ### Resource URL
-`https://storencash.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -171,7 +171,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 POST /api/v1_product.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -210,7 +210,7 @@ $response = $client->getClient()->postApi('v1_product.json', null, null, $params
 
 ## Add list product
 ### Resource URL
-`https://storencash.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -249,7 +249,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 POST /api/v1_product.json?action=list HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -280,7 +280,7 @@ Code|Description
 
 ## Update product
 ### Resource URL
-`https://storencash.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -307,7 +307,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 PUT /api/v1_product.json/22 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 61e76bf664a0597144194eeee660cdc9
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -346,7 +346,7 @@ $response = $client->getClient()->putApi('v1_product.json/22', null, null, $para
 
 ## Delete product
 ### Resource URL
-`https://storencash.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -359,7 +359,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 DELETE /api/v1_product.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -376,7 +376,7 @@ Cache-Control: no-cache
 ## Get discount
 Получение ID скидки. В случае если на сервере еще не заведена скидка, она будет создана.
 ### Resource URL
-`https://storencash.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -403,7 +403,7 @@ Cache-Control: no-cache
 ## Get discount contractor
 Получение ID клиентской скидки. В случае если на сервере еще не заведена скидка, она будет создана.
 ### Resource URL
-`https://storencash.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`

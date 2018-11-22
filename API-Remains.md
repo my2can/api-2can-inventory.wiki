@@ -5,7 +5,7 @@
 
 ## Remains by id
 ### Resource URL
-`https://storencash.com/api/v1_remains.json`
+`https://my2can.com/api/v1_remains.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -18,7 +18,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_remains.json/19 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -78,7 +78,7 @@ Cache-Control: no-cache
 
 ## List remains by store
 ### Resource URL
-`https://storencash.com/api/v1_remains.json`
+`https://my2can.com/api/v1_remains.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -95,7 +95,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_remains.json?storage_id=1&page=2&count=2&type=1,2 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -180,7 +180,7 @@ Code|Description
 ## Remains operations
 приход, продажа, перемещение, списание корректировки и т.д.
 ### Resource URL
-`https://storencash.com/api/v1_remains.json`
+`https://my2can.com/api/v1_remains.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
