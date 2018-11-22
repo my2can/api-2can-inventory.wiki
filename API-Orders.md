@@ -1,4 +1,4 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [GET order by ID](#order-by-id)
 * [GET list orders](#list-orders)
 * [ADD Order](#add-order)
@@ -7,7 +7,7 @@
 
 ## Order by id
 ### Resource URL
-`https://storencash.com/api/v1_orders.json`
+`https://my2can.com/api/v1_orders.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -22,7 +22,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_orders.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -244,7 +244,7 @@ Cache-Control: no-cache
 ```
 ## List orders
 ### Resource URL
-`https://storencash.com/api/v1_orders.json`
+`https://my2can.com/api/v1_orders.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -259,7 +259,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_orders.json?page=0&count=5&timestamp=1474277290 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -343,7 +343,7 @@ Content-Type: application/x-www-form-urlencoded
 ```
 ## Add order
 ### Resource URL
-`https://storencash.com/api/v1_orders.json`
+`https://my2can.com/api/v1_orders.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -382,7 +382,7 @@ Name|Require|Type|Description
 
 ## Update status order
 ### Resource URL
-`https://storencash.com/api/v1_orders.json`
+`https://my2can.com/api/v1_orders.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -396,7 +396,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 PUT /api/v1_orders.json/22 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 61e76bf664a0597144194eeee660cdc9
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -416,7 +416,7 @@ mzs_id=3
 
 ## Update description order
 ### Resource URL
-`https://storencash.com/api/v1_orders.json`
+`https://my2can.com/api/v1_orders.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -431,7 +431,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 PUT /api/v1_orders.json/22 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 61e76bf664a0597144194eeee660cdc9
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded

@@ -1,12 +1,12 @@
 Параметры номенклатуры
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [DELETE param](#delete-param)
 
 ## DELETE param
 Перед удалением проверяется параметр на наличие его в номенклатуре и остатках.
 
 ### Resource URL
-`https://storencash.com/api/v1_param.json`
+`https://my2can.com/api/v1_param.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -20,7 +20,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 DELETE /api/v1_param.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```

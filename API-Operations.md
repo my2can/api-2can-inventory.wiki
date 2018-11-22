@@ -1,10 +1,10 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [GET operation by ID](#operation-by-id)
 * [GET list operation](#list-operations)
 
 ## Operation by id
 ### Resource URL
-`https://storencash.com/api/v1_operation.json`
+`https://my2can.com/api/v1_operation.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -18,7 +18,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_operation.json/101 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -52,7 +52,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## List operations
 ### Resource URL
-`https://storencash.com/api/v1_operation.json`
+`https://my2can.com/api/v1_operation.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -65,7 +65,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_operation.json?timestamp=1474247810 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```

@@ -1,4 +1,4 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [GET list units by transaction (document number)](#list-units-by-transaction)
 * [GET list units by period](#list-units-by-period)
 * [POST set transaction](#set-transaction)
@@ -8,7 +8,7 @@
 
 ## List units by transaction
 ### Resource URL
-`https://storencash.com/api/v1_transaction.json`
+`https://my2can.com/api/v1_transaction.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -21,7 +21,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_transaction.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -95,7 +95,7 @@ Cache-Control: no-cache
 
 ## List units by period
 ### Resource URL
-`https://storencash.com/api/v1_transaction.json`
+`https://my2can.com/api/v1_transaction.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -113,7 +113,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_transaction.json?period=2015-05-19 - 2015-06-30&device_id=DH1005F1002345&timestamp=1474247810 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: f9dc77f5c19a7ef5df51c689c8047edd
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -188,7 +188,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## Set transaction
 ### Resource URL
-`https://storencash.com/api/v1_transaction.json`
+`https://my2can.com/api/v1_transaction.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -209,7 +209,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 POST /api/v1_transaction.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: f9dc77f5c19a7ef5df51c689c8047edd
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -228,7 +228,7 @@ remains_id=2&measureId=101&operation_id=3&storage_id=1&price=2500&count=2&device
 
 ## Delete transaction
 ### Resource URL
-`https://storencash.com/api/v1_transaction.json`
+`https://my2can.com/api/v1_transaction.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -241,7 +241,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 DELETE /api/v1_transaction.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -259,7 +259,7 @@ Cache-Control: no-cache
 ## Set retrieve by transaction
 Операция возврата по ID транзакции
 ### Resource URL
-`https://storencash.com/api/v1_transaction.json/3?action=setRetrieve`
+`https://my2can.com/api/v1_transaction.json/3?action=setRetrieve`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -272,7 +272,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 PUT /api/v1_transaction.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -291,7 +291,7 @@ Cache-Control: no-cache
 ## Update ext data by transaction
 Метод обновления данных по платежной транзакции
 ### Resource URL
-`https://storencash.com/api/v1_transaction.json/3?action=updateExtData`
+`https://my2can.com/api/v1_transaction.json/3?action=updateExtData`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -304,7 +304,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 PUT /api/v1_transaction.json/3?action=updateExtData HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: f9dc77f5c19a7ef5df51c689c8047edd
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded

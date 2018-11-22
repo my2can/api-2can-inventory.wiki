@@ -1,9 +1,9 @@
 Регистрация новой клиентской базы. При регистрации высылается пароль администратора на указанный email
 
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 
 ### Resource URL 
-`https://storencash.com/api/v1_register.json`
+`https://my2can.com/api/v1_register.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -24,7 +24,7 @@ timezone|no|varchar(100)|Временная зона
 ### Example Request
 ```
 POST /api/v1_register.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
 
@@ -43,7 +43,7 @@ email=example2%40gmail.com&subdomain=example2&phone=example2&username=example2&c
       "email": "example2@gmail.com",
       "username": "example2"
     },
-    "url": "http://example2.storencash.com"
+    "url": "http://example2.my2can.com"
   }
 }
 ```

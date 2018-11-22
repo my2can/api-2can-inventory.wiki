@@ -6,7 +6,7 @@
 * [Back API Introdution](API-2can-inventory)
 
 ### Resource URL 
-`https://storencash.com/api/v1_ticket.json`
+`https://my2can.com/api/v1_ticket.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -22,7 +22,7 @@ device_model|no|varchar(255)|Описание устройства
 ### Example Request
 ```
 PUT /api/v1_ticket.json/ca023c1c244e9bf85310460b96bd2aa8 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
 

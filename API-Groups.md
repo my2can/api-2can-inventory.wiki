@@ -9,7 +9,7 @@
 
 ## List groups
 ### Resource URL
-`https://storencash.com/api/v1_groups.json`
+`https://my2can.com/api/v1_groups.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -21,7 +21,7 @@ none
 ### Example Request
 ```
 GET /api/v1_groups.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -117,7 +117,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## Add groups
 ### Resource URL
-`https://storencash.com/api/v1_groups.json`
+`https://my2can.com/api/v1_groups.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -133,7 +133,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 POST /api/v1_groups.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -152,7 +152,7 @@ level_id=2&groups_parent_id=927&name=45
 
 ## Update groups
 ### Resource URL
-`https://storencash.com/api/v1_groups.json`
+`https://my2can.com/api/v1_groups.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -169,7 +169,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 PUT /api/v1_groups.json/918 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -190,7 +190,7 @@ name=%D1%81%D1%82%D0%B0%D1%80%D1%8B%D0%B52&offerId=10303-1
 ## Add new category
 Тот же метод что и [ADD groups](#add-groups) за исключением обязательного параметра **level_id** если его не задать, создается новое дерево категорий
 ### Resource URL
-`https://storencash.com/api/v1_category.json`
+`https://my2can.com/api/v1_category.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -206,7 +206,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 POST /api/v1_category.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -225,7 +225,7 @@ name=new category
 ## Add new property
 Тот же метод что и [ADD groups](#add-groups) за исключением обязательного параметра **level_id** если его не задать, создается новое дерево свойств
 ### Resource URL
-`https://storencash.com/api/v1_property.json`
+`https://my2can.com/api/v1_property.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -241,7 +241,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 POST /api/v1_property.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -262,7 +262,7 @@ name=new property
 Уделение группы(категории или свойства). Проверяется наличие пруппы в остатках и номенклатуре, если все условия выполнены - группа удаляется, если нет - выдается соответсвующее сообщение. Если группа содержит деревья - проверяются все ноды перед удалением.
 
 ### Resource URL
-`https://storencash.com/api/v1_groups.json`
+`https://my2can.com/api/v1_groups.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -276,7 +276,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 DELETE /api/v1_groups.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```

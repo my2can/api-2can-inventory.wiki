@@ -1,5 +1,5 @@
 # API по доступным валютам и странам
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [GET currency by ID](#currency-by-id)
 * [GET list currency](#list-currency)
 * [GET list courses](#list-courses)
@@ -7,7 +7,7 @@
 
 ## Currency by id
 ### Resource URL
-`https://storencash.com/api/v1_currency.json`
+`https://my2can.com/api/v1_currency.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -22,7 +22,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_currency.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -51,7 +51,7 @@ Cache-Control: no-cache
 
 ## List currency
 ### Resource URL
-`https://storencash.com/api/v1_currency.json`
+`https://my2can.com/api/v1_currency.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -66,7 +66,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_currency.json?page=0&count=2 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -185,7 +185,7 @@ Content-Type: application/x-www-form-urlencoded
 ## DELETE currency
 Уделение валюты. Проверяется наличие валюты в остатках, если все условия выполнены - валюта удаляется, если нет - выдается соответсвующее сообщение.
 ### Resource URL
-`https://storencash.com/api/v1_currency.json`
+`https://my2can.com/api/v1_currency.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -199,7 +199,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 DELETE /api/v1_currency.json/101 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```

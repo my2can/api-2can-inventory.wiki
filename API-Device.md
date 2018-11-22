@@ -1,4 +1,4 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [PUT activation device](#activation-device)
 * [GET device by DeviceID](#device-by-device-id)
 * [GET list device](#list-device)
@@ -139,7 +139,7 @@ Code|Description
 
 ## Device by device id
 ### Resource URL
-`https://storencash.com/api/v1_device.json`
+`https://my2can.com/api/v1_device.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -154,7 +154,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_device.json/445D-123-FG2 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
@@ -182,7 +182,7 @@ Cache-Control: no-cache
 
 ## List device
 ### Resource URL
-`https://storencash.com/api/v1_device.json`
+`https://my2can.com/api/v1_device.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -197,7 +197,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_device.json?page=0&count=100&timestamp=1486097971 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -230,7 +230,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## Update device
 ### Resource URL
-`https://storencash.com/api/v1_device.json`
+`https://my2can.com/api/v1_device.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -250,7 +250,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 PUT /api/v1_device.json/445D-123-FG2 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 61e76bf664a0597144194eeee660cdc9
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded

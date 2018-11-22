@@ -1,10 +1,10 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [GET list product](#list-staff)
 * [GET list product](#get-staff-by-id)
 
 ## List staff
 ### Resource URL
-`https://storencash.com/api/v1_staff.json`
+`https://my2can.com/api/v1_staff.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -19,7 +19,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_staff.json?page=0&count=2&timestamp=1474277290 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -64,7 +64,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## GET staff by ID
 ### Resource URL
-`https://storencash.com/api/v1_staff.json`
+`https://my2can.com/api/v1_staff.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -79,7 +79,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_staff.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```

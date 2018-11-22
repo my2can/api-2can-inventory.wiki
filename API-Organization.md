@@ -1,4 +1,4 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [GET organization by ID](#company-by-id)
 * [GET list organization](#list-company)
 * [ADD organization](#add-company)
@@ -6,7 +6,7 @@
 
 ## Company by id
 ### Resource URL
-`https://storencash.com/api/v1_sabor.json`
+`https://my2can.com/api/v1_sabor.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -20,7 +20,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_sabor.json/1 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -60,7 +60,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## List company
 ### Resource URL
-`https://storencash.com/api/v1_sabor.json`
+`https://my2can.com/api/v1_sabor.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -76,7 +76,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_sabor.json?page=0&count=2&timestamp=1474247810 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -139,7 +139,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## Add company
 ### Resource URL
-`https://storencash.com/api/v1_sabor.json`
+`https://my2can.com/api/v1_sabor.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -171,7 +171,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 POST /api/v1_sabor.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -190,7 +190,7 @@ company_name=%D0%A1%D1%82%D1%80%D0%BE%D0%B9%D0%A2%D0%B5%D1%85%D0%98%D0%BD%D0%B2%
 
 ## Update company
 ### Resource URL
-`https://storencash.com/api/v1_sabor.json`
+`https://my2can.com/api/v1_sabor.json`
 
 ### Resource Information
 * Response formats `JSON`

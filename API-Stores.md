@@ -1,11 +1,11 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [GET store by ID](#store-by-id)
 * [GET list store](#list-store)
 * [ADD store](#add-store)
 
 ## Stores by id
 ### Resource URL
-`https://storencash.com/api/v1_storage.json`
+`https://my2can.com/api/v1_storage.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -19,7 +19,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_storage.json/101 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -46,7 +46,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## List store
 ### Resource URL
-`https://storencash.com/api/v1_storage.json`
+`https://my2can.com/api/v1_storage.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -62,7 +62,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_storage.json?page=0&count=2&timestamp=1474247810 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
@@ -92,7 +92,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## Add store
 ### Resource URL
-`https://storencash.com/api/v1_storage.json`
+`https://my2can.com/api/v1_storage.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -107,7 +107,7 @@ store_address|no|varchar(200)|default = null. Адрес магазина
 ### Example Request
 ```
 POST /api/v1_storage.json HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded

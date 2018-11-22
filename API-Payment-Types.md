@@ -1,4 +1,4 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 
 ## List payment types
 Получение списка типов платежей. Если передать параметр timestamp то получим список измененных(добавленных) с момента времени переданного в timestamp. Максимально передается 1000 записей.

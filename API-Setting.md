@@ -1,10 +1,10 @@
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](API-2can-inventory)
 * [GET list settings](#list-settings)
 * [GET setting](#get-setting)
 
 ## List settings
 ### Resource URL
-`https://storencash.com/api/v1_setting.json`
+`https://my2can.com/api/v1_setting.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -19,7 +19,7 @@ Name|Require|Type|Description
 ### Example Request
 ```
 GET /api/v1_setting.json?page=0&count=20&timestamp=1474277290 HTTP/1.1
-Host: storencash.com
+Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
 Content-Type: application/x-www-form-urlencoded
