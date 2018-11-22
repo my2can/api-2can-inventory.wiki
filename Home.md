@@ -1,3 +1,5 @@
+#API 2can inventory
+
 The REST APIs provide programmatic access to read and write your StorenCash data. The REST API identifies Store&Cash users using access token responses are available in JSON! 
 The lifetime of the token - **60 minutes**
 
