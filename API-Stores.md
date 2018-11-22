@@ -1,4 +1,4 @@
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [GET store by ID](#store-by-id)
 * [GET list store](#list-store)
 * [ADD store](#add-store)

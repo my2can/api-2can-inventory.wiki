@@ -1,4 +1,4 @@
-* [Back API Introdution](Api-2can-inventory)
+* [Back API Introdution](Home)
 * [GET remains by id](#remains-by-id)
 * [GET list remains by store](#list-remains-by-store)
 * [Remains operations](#remains-operations)

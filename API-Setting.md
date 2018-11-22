@@ -1,4 +1,4 @@
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [GET list settings](#list-settings)
 * [GET setting](#get-setting)
 

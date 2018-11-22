@@ -1,4 +1,4 @@
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [PUT activation device](#activation-device)
 * [GET device by DeviceID](#device-by-device-id)
 * [GET list device](#list-device)

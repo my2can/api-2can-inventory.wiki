@@ -1,5 +1,5 @@
 # API по доступным валютам и странам
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [GET currency by ID](#currency-by-id)
 * [GET list currency](#list-currency)
 * [GET list courses](#list-courses)

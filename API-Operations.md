@@ -1,4 +1,4 @@
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [GET operation by ID](#operation-by-id)
 * [GET list operation](#list-operations)
 

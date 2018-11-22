@@ -1,5 +1,5 @@
 # API Отправка писем на произвольный email
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 
 Отправка писем на произвольный email
 ### Resource URL

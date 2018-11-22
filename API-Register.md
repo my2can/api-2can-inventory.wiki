@@ -1,6 +1,6 @@
 Регистрация новой клиентской базы. При регистрации высылается пароль администратора на указанный email
 
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 
 ### Resource URL 
 `https://my2can.com/api/v1_register.json`

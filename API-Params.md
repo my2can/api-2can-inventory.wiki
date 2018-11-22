@@ -1,5 +1,5 @@
 Параметры номенклатуры
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [DELETE param](#delete-param)
 
 ## DELETE param

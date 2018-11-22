@@ -1,5 +1,5 @@
 Получение и управление списками категорий и свойств (размеры и серии)
-* [Back API Introdution](Api-2can-inventory)
+* [Back API Introdution](Home)
 * [GET list groups](#list-groups)
 * [ADD groups](#add-groups) заполнение веток (при обязательном параметре level_id)
 * [UPDATE groups](#update-groups)

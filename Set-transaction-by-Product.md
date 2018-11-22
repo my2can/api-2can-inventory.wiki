@@ -7,7 +7,7 @@
 **document_date_r** |
 **document_number_r**
 при частичном возврате передается массив goods в котором передается идентификатор товара **product_id** и количество **count**
-* [Back API Introdution](8c09fa528356c4de8fb8)
+* [Back API Introdution](Home)
 
 ### Resource URL
 `https://storencash.com/api/v1_product.json?action=setTransaction`

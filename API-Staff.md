@@ -1,4 +1,4 @@
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [GET list product](#list-staff)
 * [GET list product](#get-staff-by-id)
 

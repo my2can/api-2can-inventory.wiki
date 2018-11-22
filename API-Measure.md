@@ -1,4 +1,4 @@
-* [Back API Introdution](Api-2can-inventory)
+* [Back API Introdution](Home)
 * [GET measure by ID](#measure-by-id)
 * [GET list measure](#list-measure)
 * [ADD measure](#add-measure)

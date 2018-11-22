@@ -1,4 +1,4 @@
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [GET organization by ID](#company-by-id)
 * [GET list organization](#list-company)
 * [ADD organization](#add-company)

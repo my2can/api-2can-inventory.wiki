@@ -1,4 +1,4 @@
-* [Back API Introdution](API-2can-inventory)
+* [Back API Introdution](Home)
 * [GET list units by transaction (document number)](#list-units-by-transaction)
 * [GET list units by period](#list-units-by-period)
 * [POST set transaction](#set-transaction)
