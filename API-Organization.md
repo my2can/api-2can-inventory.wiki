@@ -201,8 +201,8 @@ Name|Require|Type|Description
 ----|----|----|----
 **id**|yes|int(10)|default = null. Identifier company. Primary key.
 **company_name**|yes|varchar(200)|default = null. Сompany name.
-**company_address**|yes|varchar(200)|default = null. Юридический адрес организации.
-**company_address_fact**|yes|varchar(200)|default = null. Фактический адрес организации.
+**company_address**|yes|varchar(200)|default = null. Company legal address.
+**company_address_fact**|yes|varchar(200)|default = null. Company current address.
 **company_name_official**|yes|varchar(100)|default = null. Сompany official name.
 **description**|no|text|default = null. Company description.
 **vat_number**|yes|varchar(15)|default = null. Company VAT number.
