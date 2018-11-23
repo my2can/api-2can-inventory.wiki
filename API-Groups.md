@@ -1,7 +1,8 @@
-Получение и управление списками категорий и свойств (размеры и серии)
+Getting and managing category and parameter lists (sizes and series)
+
 * [Back API Introdution](Home)
 * [GET list groups](#list-groups)
-* [ADD groups](#add-groups) заполнение веток (при обязательном параметре level_id)
+* [ADD groups](#add-groups) filling in branches (with mandatory parameter level_id)
 * [UPDATE groups](#update-groups)
 * [ADD NEW Categoty](#add-new-category)
 * [ADD NEW Property](#add-new-property)
@@ -188,7 +189,7 @@ name=%D1%81%D1%82%D0%B0%D1%80%D1%8B%D0%B52&offerId=10303-1
 
 
 ## Add new category
-Тот же метод что и [ADD groups](#add-groups) за исключением обязательного параметра **level_id** если его не задать, создается новое дерево категорий
+The same method as with ADD groups, except mandatory parameter level_id, if this parameter is not set, a new category tree is created.
 ### Resource URL
 `https://my2can.com/api/v1_category.json`
 
@@ -223,7 +224,7 @@ name=new category
 }
 ```
 ## Add new property
-Тот же метод что и [ADD groups](#add-groups) за исключением обязательного параметра **level_id** если его не задать, создается новое дерево свойств
+The same method as with [ADD groups](#add-groups) except mandatory parameter **level_id** if this parameter is not set, a new properties tree is created. 
 ### Resource URL
 `https://my2can.com/api/v1_property.json`
 
@@ -259,7 +260,7 @@ name=new property
 ```
 
 ## DELETE group
-Уделение группы(категории или свойства). Проверяется наличие пруппы в остатках и номенклатуре, если все условия выполнены - группа удаляется, если нет - выдается соответсвующее сообщение. Если группа содержит деревья - проверяются все ноды перед удалением.
+Deleting group (categories or properties). Group is checked in stock and nomenclature, if all conditions match – group is deleted, if not – a corresponding message is displayed. If group contains trees – all nodes are checked before deletion.
 
 ### Resource URL
 `https://my2can.com/api/v1_groups.json`
@@ -271,7 +272,7 @@ name=new property
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**id**|yes|bigint(10)|default = null. Идентификатор удаляемой группы.
+**id**|yes|bigint(10)|default = null. ID for the group to be deleted.
 
 ### Example Request
 ```
@@ -293,5 +294,5 @@ Cache-Control: no-cache
 ### Error codes
 Code|Description
 ----|----
-'04001'|Данное свойство уже используется, удалять нельзя
-'04002'|Данной группы не найдено в справочнике
+'04001'|This property is being used, cannot delete
+'04002'|No such group in reference
