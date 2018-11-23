@@ -159,8 +159,8 @@ Cache-Control: no-cache
 ### Error codes
 Code|Description
 ----|----
-'03003'|Нет такой номенклатуры
-'10010'|Склад с таким ID не существует
+'03003'|No such nomenclature
+'10010'|Store with such ID does not exist
 
 ####Example error response
 ```JSON
@@ -178,7 +178,7 @@ Code|Description
 
 
 ## Remains operations
-приход, продажа, перемещение, списание корректировки и т.д.
+Entry of goods to the store, sales, moving, write down, editing etc.
 ### Resource URL
 `https://my2can.com/api/v1_remains.json`
 ### Resource Information
@@ -188,33 +188,33 @@ Code|Description
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**autoprihod**|no|int(10)|default = 1. Признак автоматического оприходования (0 - без автоприхода, 1 - автоприход включен) на склад, т.е. в случае если операция расхода, и данного товара нет на складе, будет произведен автоматичсекий приход (автоприход) на склад а затем списание.
-**db_id**|no|int(10)|default = 0. Идентификатор контрагента или склада (зависит от операции, для операции перемещения устанавливается [ID склада](https://gist.github.com/stepun/cebc30d6c9bea65f3ec4#list-store), для других операций устанавливается [ID контрагента](https://gist.github.com/stepun/019ccab787d745abecbf#list-company))
-**mz_id**|yes|int(10)|default = 0. Идентификатор заказа (тут устанавливается [ID заказа](https://gist.github.com/stepun/f4806e451c38c9d79c71#list-orders), если выбранный товар является привязанным к заказу иначе 0).
-**sabor_kid**|yes|int(10)|default = 0. [Идентификатор контрагента](https://gist.github.com/stepun/019ccab787d745abecbf#list-company).
-**sabor_rid**|yes|int(10)|default = 1. Идентификатор резидента (по-умолчанию идентификатор вашей организации из справочника организаций).
-**storage_id**|yes|int(10)|default - 0. [Идентификатор склада](https://gist.github.com/stepun/cebc30d6c9bea65f3ec4#list-store) (магазина), на который (с которого) делает приход (расход).
-**operation_id**|yes|int(10)|default - 10. [Идентификатор операции](https://gist.github.com/stepun/1bafa9dd3ab9f100e74d#list-operations).
-**svop_pu**|yes|int(10)|default - 1. Признак операции (1 - приход (Операции приход, возврат, корректировка), 2 - расход (продажа, списание).)
-**svop_pvp**|yes|int(10)|default - 1. Признак мультиопераций (Для операции корректировки = 0, для операции перемещения = 2, для остальных = 1)
-[**goods**](#goods-parameters)|no|array|default - null. Массив товаров, входящих в транзакцию. 
+**autoprihod**|no|int(10)|default = 1. Attribute for automatic entry of goods (0 – no automatic entry of goods, 1 – automatic entry of goods on), i.e. in case of withdrawal operation is performed without goods in stock, the automatic entry of goods will be performed and then they will be written off.
+**db_id**|no|int(10)|default = 0. Contractor or store ID (depends on operation, store ID is used for move operation, (https://gist.github.com/stepun/cebc30d6c9bea65f3ec4#list-store), contractor ID for other operations (https://gist.github.com/stepun/019ccab787d745abecbf#list-company))
+**mz_id**|yes|int(10)|default = 0. Order ID (ID is set here, ) (тут устанавливается [ID заказа] (https://gist.github.com/stepun/f4806e451c38c9d79c71#list-orders), if selected item is linked to the order, otherwise 0).
+**sabor_kid**|yes|int(10)|default = 0. [Contractor ID](https://gist.github.com/stepun/019ccab787d745abecbf#list-company).
+**sabor_rid**|yes|int(10)|default = 1. Resident ID (by default - your business ID from company reference book).
+**storage_id**|yes|int(10)|default - 0. Store (shop) ID, to (from) which goods are received (withdrawn).
+**operation_id**|yes|int(10)|default - 10. [Operation ID](https://gist.github.com/stepun/1bafa9dd3ab9f100e74d#list-operations).
+**svop_pu**|yes|int(10)|default - 1. Operation attribute (1 – arrival (entry of goods, return of goods, correction), 2 – withdrawal (sale, write-off).
+**svop_pvp**|yes|int(10)|default - 1. Multi-operation attribute (for correction = 0, for movement = 2, for all other operations = 1)
+[**goods**](#goods-parameters)|no|array|default - null. Array of goods included in transaction.
 
 ### Goods parameters
 Name|Require|Type|Description
 ----|----|----|----
-**mz_id**|no|int(10)|default - 0. Идентификатор заказа. Если = 0 то добавление нового заказа, если не равен 0 то изменение.
-**document_number**|no|varchar(10)|default - 0. Номер документа. По-умолчанию равен идентификатору транзакции.
-**document_date**|no|date|default - now. Дата документа
-**sabor_kid**|no|int(10)|default - 0. [Идентификатор контрагента товара](https://gist.github.com/stepun/019ccab787d745abecbf#list-company) - поставщик.
-**product_id**|yes|int(10)|default - 0. [Идентификатор номенклатуры](https://gist.github.com/stepun/ec390d0d9004923dae32#list-product)
-**measureId**|yes|int(10)|default - 0. [Идентификатор единицы измерения](https://gist.github.com/stepun/5965bb9d6c94071a1194#list-measure)
-**price_p**|no|double|default - 0. Закупочная цена (учетная).
-**price**|no|double|default - 0. Цена продажи.
-**container**|no|varchar(32)|default - null. [Идентификатор контейнера](https://gist.github.com/stepun/d294d595dfed3b791e56#list-remains-by-store)
-**count**|no|double|default - 0. Количество товара(услуг) в указанных единицах измерения.
-**remains_id**|no|int(10)|default - null. [Идентификатор остатка](https://gist.github.com/stepun/d294d595dfed3b791e56#list-remains-by-store)
-**remains_barcode**|no|varchar(15)|default - null. Штрих код в формате EAN13
-**properties**|no|array|default - null. Массив свойств ```{0:{value_id:935, level_id:2}}``` где value_id это идентификатор значения свойства [data:collection:id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups), level_id - идентификатор уровня дерева свойств [data:collection:level_id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups)
+**mz_id**|no|int(10)|default - 0. Order ID. If = 0 – addition of new order, if not 0 - modification.
+**document_number**|no|varchar(10)|default - 0. Document number. By default - same as transaction ID.
+**document_date**|no|date|default - now. Document date
+**sabor_kid**|no|int(10)|default - 0. [Item contractor ID](https://gist.github.com/stepun/019ccab787d745abecbf#list-company) - supplier.
+**product_id**|yes|int(10)|default - 0. [Product nomenclature ID](https://gist.github.com/stepun/ec390d0d9004923dae32#list-product)
+**measureId**|yes|int(10)|default - 0. [Measuring unit ID](https://gist.github.com/stepun/5965bb9d6c94071a1194#list-measure)
+**price_p**|no|double|default - 0. Purchase price (valuation price).
+**price**|no|double|default - 0. Selling price.
+**container**|no|varchar(32)|default - null. [Container ID](https://gist.github.com/stepun/d294d595dfed3b791e56#list-remains-by-store)
+**count**|no|double|default - 0. . Number of items (services) in selected measuring units.
+**remains_id**|no|int(10)|default - null. [Stock ID](https://gist.github.com/stepun/d294d595dfed3b791e56#list-remains-by-store)
+**remains_barcode**|no|varchar(15)|default - null. Barcode in EAN13 format
+**properties**|no|array|default - null. Properties array {0:{value_id:935, level_id:2}} where value_id is property ID value for [data:collection:id], level_id – level ID for properties tree [data:collection:level_id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups)
 
 ### Example Request for [snc-sdk-php](https://github.com/stepun/snc-sdk-php)
 ```PHP
