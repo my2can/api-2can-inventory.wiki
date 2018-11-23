@@ -72,7 +72,7 @@ Name|Require|Type|Description
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 **date**|no|date(Y-m-d)|default = 0. Change the date. (2016-01-01)
-**storage_id**|no|int(10)|default = null. Идентификатор склада, для запросов цены установленной для выбранного склада (price_sp)
+**storage_id**|no|int(10)|default = null. Storage identifier for requesting price set for the selected storage(price_sp)
 
 ### Example Request
 ```
@@ -163,9 +163,9 @@ Name|Require|Type|Description
 **price_p**|no|double|default = 0. Purchase price.
 **picture**|no|varchar(255)|default = null. URL picture. Picture moved to Amazone S3 stream service.
 **external_id**|no|varchar(100)|default = null. External identificator product. ID product in yous system.
-**barcode**|no|String|default - '' Штрихкод номенклатуры
-**stnds**|no|Int(2)|default - 0 Ставка НДС для номенклатуры
-**category_name**|no|String(80)| Название категории, создает в корне новую если такой не существует
+**barcode**|no|String|default - '' Nomenclature barcode
+**stnds**|no|Int(2)|default - 0 VAT value for the nomenclature
+**category_name**|no|String(80)| Category name, creates new in root if no such name exists 
 **groups**|no|Array()|default = null. Categories an Properties related with product.
 
 ### Example Request
@@ -219,8 +219,8 @@ $response = $client->getClient()->postApi('v1_product.json', null, null, $params
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**products**|yes|array|Список передаваемой номенлатуры
-**properties**|no|array|Список параметров со значениями
+**products**|yes|array|List of sent product nomenclature
+**properties**|no|array|List of parameters with values
 
 ### List products
 Name|Require|Type|Description
@@ -233,18 +233,18 @@ Name|Require|Type|Description
 **price_p**|no|double|default = 0. Purchase price.
 **picture**|no|varchar(255)|default = null. URL picture. Picture moved to Amazone S3 stream service.
 **external_id**|no|varchar(100)|default = null. External identificator product. ID product in yous system.
-**barcode**|no|String|default - '' Штрихкод номенклатуры
-**stnds**|no|Int(2)|default - 0 Ставка НДС для номенклатуры
-**category_name**|no|String(80)| Название категории, создает в корне новую если такой не существует, можно передать уровни через двоеточие ":", в этом случае создастся новая ветка если таковая не существует.
-**uparams**|no|varchar(500)|default - null. Список учетных параметров разделенных двоеточием ":". Пример: 'Серийный номер:Срок годности'
-**params**|no|varchar(500)|default - null. Список не учетных параметров разделенных двоеточием, значения параметров передаеются через разделитель "=>". Пример: 'Цвет=>синий:Вес=>100гр'
-**property**|no|varchar(200)|default - null. Свойство номенклатуры, доступные свойства и их значения должны быть переданы в массиве properties
+**barcode**|no|String|default - '' Nomenclature barcode
+**stnds**|no|Int(2)|default - 0 VAT value for the nomenclature
+**category_name**|no|String(80)| Category name, creates new in root if no such name exists, levels can be described using colon ":", if such branch did not exist, a new branch is created, .
+**uparams**|no|varchar(500)|default - null. List of accounting parameters, separated by colon ":". Example: ‘Serial number:Best before date’
+**params**|no|varchar(500)|default - null. List of non-accounting parameters, separated by colon, parameter values are translated using delimiter  "=>". Example: 'Color=>blue:Weight=>100g'
+**property**|no|varchar(200)|default - null. Nomenclature properties, available properties and their values must be translated in properties array.
 
 ### List properties
 Name|Require|Type|Description
 ----|----|----|----
-**name**|yes|varchar(80)|Название свойства
-**values**|yes|varchar(500)|Значения свойства разделенные двоеточием ":"
+**name**|yes|varchar(80)|Property name
+**values**|yes|varchar(500)|Property values, separated by colon ":"
 
 ### Example Request
 ```
@@ -260,8 +260,8 @@ products=[{"name":"test product1","price": 123.12,"measureId":102}]
 ### Error codes
 Code|Description
 ----|----
-'03001'|Не передан список номенлатуры, или формат данных не соответсвует описанию
-'03002'|Свойство "%s" не найдено в списке
+'03001'|List of nomenclature has not been translated or data format does not match the description
+'03002'|No property "%s" found in the list
 
 ####Example error response
 ```JSON
@@ -298,9 +298,9 @@ Name|Require|Type|Description
 **price_p**|no|double|default = 0. Purchase price.
 **picture**|no|varchar(255)|default = null. URL picture. Picture moved to Amazone S3 stream service.
 **external_id**|no|varchar(100)|default = null. External identificator product. ID product in yous system.
-**barcode**|no|String|default - '' Штрихкод номенклатуры
-**stnds**|no|Int(2)|default - 0 Ставка НДС для номенклатуры
-**category_name**|no|String(80)| Название категории, создает в корне новую если такой не существует
+**barcode**|no|String|default - '' Nomenclature barcode
+**stnds**|no|Int(2)|default - 0 VAT value for the nomenclature
+**category_name**|no|String(80)| Category name, creates new in root if no such name exists
 **groups**|no|Array()|default = null. Categories an Properties related with product. Example: {"2":"927","4":"922"} where 2 or 4 = [handbook=>levels=>id](abc58553c1a7c98640dd#list-groups) and 927 or 922 = [groups=>collection=>id](abc58553c1a7c98640dd#list-groups)
 
 
@@ -374,7 +374,7 @@ Cache-Control: no-cache
 ```
 
 ## Get discount
-Получение ID скидки. В случае если на сервере еще не заведена скидка, она будет создана.
+Getting ID for client discount. In case there is no discount on the server, a new one will be created.
 ### Resource URL
 `https://my2can.com/api/v1_product.json`
 ### Resource Information
