@@ -41,7 +41,7 @@ Getting the list of clients. If timestamp parameter is translated, we will recei
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**timestamp**|no|int(10)|default = 0. Получить данные с данной даты (Time Stamp формат - количество миллисекунд с 1 января 1970 года. Необходим для получения обновленных данных).
+**timestamp**|no|int(10)|default = 0. Receive data from set date. (Time Stamp format - number of milliseconds passed since January 1 1970. Required to refresh data).
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 
@@ -94,14 +94,14 @@ Content-Type: application/x-www-form-urlencoded
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**company_name**|yes|varchar(200)|default = null. ФИО клиента.
-**company_address**|no|varchar(200)|default = null. Почтовый адрес клиента.
+**company_name**|yes|varchar(200)|default = null. Client name, surname.
+**company_address**|no|varchar(200)|default = null. Client address.
 **description**|no|text|default = null. Client description.
-**discount**|no|int|default = 0. Персональная скидка клиента от 0 до 99.
-**phone**|yes|varchar(20)|default = null. Мобильный телефон клиента.
+**discount**|no|int|default = 0. Client’s personal discount, from 0 to 99.
+**phone**|yes|varchar(20)|default = null. Client’s cellphone number.
 **city**|no|varchar(18)|default = null. City or any locality.
 **external_id**|no|varchar(100)|default = null. External ID.
-**email**|no|varchar(100)|default = null. Email клиента.
+**email**|no|varchar(100)|default = null. Client’s email.
 
 ### Example Request
 ```
@@ -149,12 +149,12 @@ Content-Type: application/x-www-form-urlencoded
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**id**|yes|int(10)|default = null. Идентификатор клиента. Primary key.
-**company_name**|yes|varchar(200)|default = null. ФИО клиента.
-**company_address**|no|varchar(200)|default = null. Почтовый адрес клиента.
-**description**|no|text|default = null. Описание.
-**discount**|no|varchar(15)|default = null. Персональная скидка клиента от 0 до 99.
-**phone**|yes|varchar(20)|default = null. Мобильный клиента.
+**id**|yes|int(10)|default = null. Client ID. Primary key.
+**company_name**|yes|varchar(200)|default = null. Client name, surname.
+**company_address**|no|varchar(200)|default = null. Client address.
+**description**|no|text|default = null. Description.
+**discount**|no|varchar(15)|default = null. Client’s personal discount, from 0 to 99.
+**phone**|yes|varchar(20)|default = null. Client’s cellphone number.
 **external_id**|no|varchar(100)|default = null. External ID.
 
 ### Example Request
@@ -188,8 +188,8 @@ Content-Type: application/x-www-form-urlencoded
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**id**|yes|int(10)|default = null. Идентификатор клиента. Primary key.
-**discount**|no|varchar(15)|default = null. Персональная скидка клиента от 0 до 99.
+**id**|yes|int(10)|default = null. Client ID. Primary key.
+**discount**|no|varchar(15)|default = null. Client’s personal discount, from 0 to 99.
 
 ### Example Request
 ```
