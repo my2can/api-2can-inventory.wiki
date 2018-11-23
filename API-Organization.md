@@ -69,7 +69,7 @@ Content-Type: application/x-www-form-urlencoded
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**timestamp**|no|int(10)|default = 0. Получить данные с данной даты (Time Stamp формат - количество миллисекунд с 1 января 1970 года. Необходим для получения обновленных данных).
+**timestamp**|no|int(10)|default = 0. Receive data from set date. (Time Stamp format  - number of milliseconds passed since January, 1 1970. Required to refresh data).
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 
@@ -149,8 +149,8 @@ Content-Type: application/x-www-form-urlencoded
 Name|Require|Type|Description
 ----|----|----|----
 **company_name**|yes|varchar(200)|default = null. Сompany name.
-**company_address**|yes|varchar(200)|default = null. Юридический адрес организации.
-**company_address_fact**|yes|varchar(200)|default = null. Фактический адрес организации.
+**company_address**|yes|varchar(200)|default = null. Company legal address.
+**company_address_fact**|yes|varchar(200)|default = null. Company current address.
 **company_name_official**|yes|varchar(100)|default = null. Сompany official name.
 **description**|no|text|default = null. Company description.
 **vat_number**|yes|varchar(15)|default = null. Company VAT number.
@@ -159,11 +159,11 @@ Name|Require|Type|Description
 **swift**|no|varchar(30)|default = null. SWIFT or BIK number.
 **company_type_id**|yes|int(9)|default = null. Company type ID. 1 = clients, 2 = companies.
 **bank**|no|varchar(50)|default = null. Company bank name.
-**ceo_name**|yes|varchar(36)|default = null. Генеральный директор.
-**accountant_name**|no|varchar(50)|default = null. Accountat name.
+**ceo_name**|yes|varchar(36)|default = null. Company CEO name.
+**accountant_name**|no|varchar(50)|default = null. Accountant name.
 **city**|no|varchar(18)|default = null. City or any locality.
-**kpp**|no|varchar(20)|default = null.  KPP uses only in Russia maybe.
-**ogrn**|no|varchar(20)|default = null. OGRN uses only in Russia maybe.
+**kpp**|no|varchar(20)|default = null.  KPP (may be used only in Russia).
+**ogrn**|no|varchar(20)|default = null. OGRN (may be used only in Russia).
 **external_id**|no|varchar(100)|default = null. External ID.
 **corr_account**|no|varchar(32)|default = null. Correspondent bank account.
 **account_number**|no|varchar(32)|default = null. IBAN or account number.
