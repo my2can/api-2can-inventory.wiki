@@ -1,7 +1,7 @@
-Получение ticket для создания token ключа для включение во все API запросы. token вставляется в header запроса и имеет время жизни 1 час с момента создания. Token ключ получается путем md5 шифрования PRIVATE_KEY ключа и ticket ключа. 
-Пример на php: $token = md5($PRIVATE_KEY . $tiket); 
+Getting ticket for creation of token key to be included into all API requests. Token is inserted into request header and has 1 hour lifetime. Token key is made with md5 encryption of PRIVATE_KEY key and ticket key. 
+Example in php: $token = md5($PRIVATE_KEY . $tiket); 
 
-При передаче device_id идет проверка статуса устройства, если такого устройства не существует то оно регистрируется со статусом **deny**
+Device status is checked on translation of device_id if device does not exist, it is registered with **deny** status.
 
 * [Back API Introdution](Home)
 
@@ -16,8 +16,8 @@
 Name|Require|Type|Description
 ----|----|----|----
 **public_key**|yes|char(32)|Public Key
-device_id|no|varchar(100)|Идентификатор внешнего устройства
-device_model|no|varchar(255)|Описание устройства
+device_id|no|varchar(100)|External device ID
+device_model|no|varchar(255)|Device description
 
 ### Example Request
 ```
@@ -41,8 +41,8 @@ device_id=DD221T78GGH
 ### Error codes
 Code|Description
 ----|----
-401|не создан PRIVATE_KEY
-'01001'|Пользователя по запрашиваемому PUBLIC_KEY не существует
+401|PRIVATE_KEY has not been created
+'01001'|No existing user for requested PUBLIC_KEY
 
 ####Example error response
 ```JSON
