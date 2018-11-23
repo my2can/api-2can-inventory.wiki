@@ -1,7 +1,7 @@
-# API Отправка писем на произвольный email
+# API Sending to specicfied email
 * [Back API Introdution](Home)
 
-Отправка писем на произвольный email
+Sending to specicfied email
 ### Resource URL
 `https://my2can.com/api/v1_emailsend.json`
 
@@ -13,11 +13,11 @@
 
 Name|Require|Type|Description
 ----|----|----|----
-**template**|yes|varchar(255)|Шаблон письма.
-**body**|yes|varchar(255)|Тело письма.
-**subject**|yes|varchar(255)|Тема письма.
-**link**|yes|varchar(255)|Ссылка письма.
-**email**|yes|varchar(255)|Email адресата.
+**template**|yes|varchar(255)|Letter template.
+**body**|yes|varchar(255)|Letter body.
+**subject**|yes|varchar(255)|Letter topic.
+**link**|yes|varchar(255)|Letter link.
+**email**|yes|varchar(255)|Recipient email.
 
 ### Example Request
 ```
