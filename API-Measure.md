@@ -142,9 +142,9 @@ Name|Require|Type|Description
 **id**|yes|int(10)|default = null. Store&Cash Measure identifier.
 **measure_short_name**|no|varchar(3)|default = null. measure short name.
 **measure_full_name**|no|varchar(15)|default = null. measure full name.
-**localization_key_short_name**|no|varchar(40)|default = ''. Ключ локализации для короткого наимеования.
-**localization_key_full_name**|no|varchar(40)|default = ''. Ключ локализации для полного наимеования.
-**fraction_digits_number**|no|int|default = 3. количество знаков дробной части.
+**localization_key_short_name**|no|varchar(40)|default = ''. Localization key for short name.
+**localization_key_full_name**|no|varchar(40)|default = ''. Localization key for full name.
+**fraction_digits_number**|no|int|default = 3. Number of decimal digits.
 
 ### Example Request
 ```
@@ -168,7 +168,8 @@ measure_full_name=%D0%A6%D0%B8%D1%81%D1%82%D0%B5%D1%80%D0%BD%D1%8B&measure_short
 ```
 
 ## DELETE measure
-Уделение единицы измерения. Проверяется наличие единицы измерения в остатках и номенклатуре, если все условия выполнены - единица измерения удаляется, если нет - выдается соответсвующее сообщение.
+Removing measuring units. Measuring unit is checked in stock and product nomenclature, if all conditions are met – measuring unit is deleted, if not – a corresponding message is displayed. 
+
 ### Resource URL
 `https://my2can.com/api/v1_measure.json`
 
@@ -179,7 +180,7 @@ measure_full_name=%D0%A6%D0%B8%D1%81%D1%82%D0%B5%D1%80%D0%BD%D1%8B&measure_short
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**id**|yes|bigint(10)|default = null. Идентификатор удаляемой единицы измерения.
+**id**|yes|bigint(10)|default = null. ID for measuring unit that is being deleted.
 
 ### Example Request
 ```
@@ -201,5 +202,5 @@ Cache-Control: no-cache
 ### Error codes
 Code|Description
 ----|----
-'06001'|Единицы измерения с таким ID не существует
-'06002'|Единица измерения с таким ID присутсвует в номенклатуре
+'06001'|No measuring unit with such ID
+'06002'|Measuring unit with this ID is in the product nomenclature
