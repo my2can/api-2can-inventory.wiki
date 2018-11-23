@@ -177,7 +177,7 @@ Content-Type: application/x-www-form-urlencoded
 ```
 
 ## Update discount
-Обновить персональную скидку клиента
+Refresh client's personal discount
 ### Resource URL
 `https://my2can.com/api/v1_clients.json`
 
