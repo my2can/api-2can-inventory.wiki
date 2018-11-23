@@ -1,4 +1,4 @@
-Регистрация новой клиентской базы. При регистрации высылается пароль администратора на указанный email
+Registering new client database. Admin password is sent to defined email on registration.
 
 * [Back API Introdution](Home)
 
@@ -13,13 +13,13 @@
 Name|Require|Type|Description
 ----|----|----|----
 **email**|yes|varchar(40)|Email
-**subdomain**|yes|varchar(100)|Поддомен кабинета клиента
-username|no|varchar(100)|Username пользователя
-phone|no|varchar(100)|Телефон пользователя
-config|no|varchar(100)|(Default 1)Номер конфигурационной БД
-locale|no|varchar(100)|(Default ru_RU) Язык интерфейса пользователя. Доступный список локали (ru_RU, en_US)
-[currency_code](82c16b812c224c43a827ff383b090586)|no|varchar(100)|(Default RUB (Российский рубль)) Код валюты в международном формате
-timezone|no|varchar(100)|Временная зона
+**subdomain**|yes|varchar(100)|Client account subdomain
+username|no|varchar(100)|Username
+phone|no|varchar(100)|User phone number
+config|no|varchar(100)|(Default 1)Configuration database number
+locale|no|varchar(100)|(Default ru_RU) UI language. Locale available list (ru_RU, en_US)
+[currency_code](82c16b812c224c43a827ff383b090586)|no|varchar(100)|(Default RUB (Russian ruble)) Currency code in international format
+timezone|no|varchar(100)|Timezone
 
 ### Example Request
 ```
@@ -51,11 +51,11 @@ email=example2%40gmail.com&subdomain=example2&phone=example2&username=example2&c
 ### Error codes
 Code|Description
 ----|----
-'02001'|Переданные параметры имеют не верный формат
-'02002'|База не создана
-'02003'|Не зарегистрирован пользователь
-'02004'|Не зарегистрированы ключи
-'13001'|Такой email уже зарегистрирован в системе
+'02001'|Sent parameters have incorrect format
+'02002'|Database is not created
+'02003'|User is not registered
+'02004'|Keys are not registered
+'13001'|This email is already registered in the system
 
 ####Example error response
 ```JSON
