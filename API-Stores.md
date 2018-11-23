@@ -55,7 +55,7 @@ Content-Type: application/x-www-form-urlencoded
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**timestamp**|no|int(11)|default = 0. Получить данные с данной даты (Time Stamp формат - количество миллисекунд с 1 января 1970 года. Необходим для получения обновленных данных).
+**timestamp**|no|int(11)|default = 0.Receive data from set date. (Time Stamp format  - number of milliseconds passed since January, 1 1970. Required to refresh data).
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 
@@ -101,8 +101,8 @@ Content-Type: application/x-www-form-urlencoded
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**store_name_full**|yes|varchar(100)|Название склада(магазина).
-store_address|no|varchar(200)|default = null. Адрес магазина
+**store_name_full**|yes|varchar(100)|Store (shop) name.
+store_address|no|varchar(200)|default = null. Shop address
 
 ### Example Request
 ```
