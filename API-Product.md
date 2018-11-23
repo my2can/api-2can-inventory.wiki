@@ -400,8 +400,8 @@ Cache-Control: no-cache
 }
 ```
 
-## Get discount contractor
-Получение ID клиентской скидки. В случае если на сервере еще не заведена скидка, она будет создана.
+## Get contractor discount 
+Getting ID for contractor discount. In case there is no discount on the server, a new one will be created.
 ### Resource URL
 `https://my2can.com/api/v1_product.json`
 ### Resource Information
