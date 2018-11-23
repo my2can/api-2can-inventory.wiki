@@ -7,7 +7,7 @@
 * [Создание нового устройства](#new-device)
 
 ## New device
-Активация нового устройства
+New device activation
 
 ### Resource URL 
 `https://my2can.com/api/v1_device.json`
@@ -16,7 +16,7 @@
 
 Name|Require|Type|Description
 ----|----|----|----
-**device_address**|no|varchar(200)|Адрес устройства.
+**device_address**|no|varchar(200)|Device address.
 
 ### Example Request
 ```
@@ -51,7 +51,7 @@ Cache-Control: no-cache
 }
 ```
 
-## Reactivation device
+## Device re-activation
 Переактивация устройства.
 ### Resource URL 
 `https://my2can.com/api/v1_device.json`
@@ -99,8 +99,8 @@ Cache-Control: no-cache
 ```
 
 
-## Activation device
-Активация устройства.
+## Device activation
+Device activation.
 ### Resource URL 
 `https://my2can.com/api/v1_auth.json`
 
@@ -111,10 +111,10 @@ Cache-Control: no-cache
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**activation_code**|yes|char(8)|Код активации устройства
-**device_id**|yes|varchar(100)|Идентификатор внешнего устройства
-device_model|no|text|Описание устройства
-device_address|no|varchar(200)|Адрес торговой точки (Доступно с версии 1.0.0)
+**activation_code**|yes|char(8)|Device activation code
+**device_id**|yes|varchar(100)|External device ID
+device_model|no|text|Device description
+device_address|no|varchar(200)|Point of sale address (available starting with v.1.0.0)
 
 ### Example Request
 ```
@@ -132,9 +132,9 @@ Cache-Control: no-cache
 ### Error codes
 Code|Description
 ----|----
-'01003'|Кода активации не найдено
-'01004'|Код активации уже использован
-'99003'|Не передан обязательный параметр device_id
+'01003'|Activation code not found
+'01004'|Activation code is already used
+'99003'|Mandatory parameter ‘device_id’ was not translated
 
 
 ## Device by device id
@@ -192,7 +192,7 @@ Name|Require|Type|Description
 ----|----|----|----
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
-**timestamp**|no|int|default = 0. Список устройств измененных с указанной даты (>=).
+**timestamp**|no|int|default = 0. List of devices modified from set date (>=).
 
 ### Example Request
 ```
@@ -240,12 +240,12 @@ Content-Type: application/x-www-form-urlencoded
 Name|Require|Type|Description
 ----|----|----|----
 **id**|no|int(10)|default = null. Store&Cash device identifier.
-**name**|no|varchar(50)|default = null. Название устройства (семантика).
-**device_id**|**yes**|varchar(50)|default = null. Уникальный идентификатор устройства (серийный номер).
-**device_model**|no|text|default = null. Модель (описание) устройства.
-**is_available**|no|int(1)|default = null.  Доступность устройства на приложениях 2can Касса.
-**storage_id**|no|int(10)|default = 0. Идентификатор склада к которому привязано устройство.
-**device_address**|no|varchar(200)|default = null. Адрес торговой точки. (Доступно с версии 1.0.0)
+**name**|no|varchar(50)|default = null. Device name (semantics).
+**device_id**|**yes**|varchar(50)|default = null. Device unique ID (serial number).
+**device_model**|no|text|default = null. Device model (description).
+**is_available**|no|int(1)|default = null.  Device availability for 2can Register apps.
+**storage_id**|no|int(10)|default = 0. Store ID for store, to which the device is linked.
+**device_address**|no|varchar(200)|default = null. Point of sale address. (Available starting with v.1.0.0)
 
 ### Example Request
 ```
