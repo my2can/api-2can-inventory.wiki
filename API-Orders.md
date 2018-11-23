@@ -252,7 +252,7 @@ Cache-Control: no-cache
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**timestamp**|no|int(11)|default = 0. Получить данные с данной даты (Time Stamp формат - количество миллисекунд с 1 января 1970 года. Необходим для получения обновленных данных).
+**timestamp**|no|int(11)|default = 0. Receive data from set date. (Time Stamp format - number of milliseconds passed since January 1 1970. Required to refresh data).
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 
@@ -351,34 +351,34 @@ Content-Type: application/x-www-form-urlencoded
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**autoprihod**|no|int(10)|default = 1. Признак автоматического оприходования (0 - без автоприхода, 1 - автоприход включен) на склад, т.е. в случае если операция расхода, и данного товара нет на складе, будет произведен автоматичсекий приход (автоприход) на склад а затем списание.
-**db_id**|no|int(10)|default = 0. Идентификатор контрагента или склада (зависит от операции, для оформления заказа это идентификатор контрагента на которого делаем заказ)
-**mz_id**|no|int(10)|default = 0. Идентификатор заказа. Если = 0 то добавление нового заказа, если не равен 0 то изменение.
-**sabor_kid**|no|int(10)|default = 0. Идентификатор контрагента.
-**contractor**|no|array|default = null. Массив значений полей контрагента {"external_id": "123", "company_name": "Test"} более подробно о списке полей смотрите [API company](019ccab787d745abecbf#company-by-id).
-**payment_document**|no|array|default = null. Массив значений полей платежного документа {"document_number": "55В-22", "ddok": "2017-01-19", "sumv": 50}.
-**descr**|no|text|default = null. Коментарий заказа.
-**address**|no|text|default = null. Адрес доставки.
-**device_id**|no|varchar(100)|default = null. default - null Уникальный идентификатор устройства (касса, терминал и тд).
-**sabor_rid**|no|int(10)|default = 1. Идентификатор резидента (по-умолчанию идентификатор вашей организации из справочника организаций).
-**storage_id**|yes|int(10)|default - 0. Идентификатор склада (магазина), на который (с которого) делает приход (расход).
-**operation_id**|no|int(10)|default - 10. Идентификатор операции. (по умолчанию идентификатор операции заказа = 10)
-**svop_pu**|no|int(10)|default - 1. Признак операции (1 - приход, 2 - расход. Для оформления заказа признак должен быть = 1)
-**svop_pvp**|no|int(10)|default - 1. Признак мультиопераций (Для оформления заказа признак должен быть = 1)
-[**goods**](#goods-parameters)|yes|array|default - null. Массив товар, входящих в заказ. 
+**autoprihod**|no|int(10)|default = 1. Attribute for automatic entry of goods (0 – no automatic entry of goods, 1 – automatic entry of goods on), i.e. in case of withdrawal operation is performed without goods in stock, the automatic entry of goods will be performed and then they will be written off.
+**db_id**|no|int(10)|default = 0. Contractor or store ID (depends on operation, contractor ID is used for order operation)
+**mz_id**|no|int(10)|default = 0. Order ID. If = 0 - a new order is added, if not = 0, order is modified.
+**sabor_kid**|no|int(10)|default = 0. Contractor ID.
+**contractor**|no|array|default = null. Values array for contractor fields {"external_id": "123", "company_name": "Test"} to learn more about the list of fields see [API company](019ccab787d745abecbf#company-by-id).
+**payment_document**|no|array|default = null. Values array for payment document fields {"document_number": "55В-22", "ddok": "2017-01-19", "sumv": 50}..
+**descr**|no|text|default = null. Order comment.
+**address**|no|text|default = null. Delivery address.
+**device_id**|no|varchar(100)|default = null. default - null Device unique ID (Register, terminal, etc).
+**sabor_rid**|no|int(10)|default = 1. Resident ID (by default – your company ID from companies reference book).
+**storage_id**|yes|int(10)|default - 0. Store (shop) ID to which (from which) goods are received (withdrawn).
+**operation_id**|no|int(10)|default - 10. Operation ID (by default order operation ID = 10)
+**svop_pu**|no|int(10)|default - 1. Operation attribute (1 - receive, 2 - withdraw. Attribute must be = 1 to make an order)
+**svop_pvp**|no|int(10)|default - 1. Multi-operation attribute (Attribute must be = 1 to make an order).
+[**goods**](#goods-parameters)|yes|array|default - null. Array of goods included in the order. 
 
 ### Goods parameters
 Name|Require|Type|Description
 ----|----|----|----
-**mz_id**|yes|int(10)|default - 0. Идентификатор заказа. Если = 0 то добавление нового заказа, если не равен 0 то изменение.
-**document_number**|no|varchar(50)|default - 0. Номер документа. По-умолчанию равен идентификатору транзакции.
-**document_date**|no|date|default - now. Дата документа
-**sabor_kid**|no|int(10)|default - 0. Идентификатор контрагента товара.
+**mz_id**|yes|int(10)|default - 0. Order ID. If = 0 then a new order is added, if not = 0 – the order is modified.
+**document_number**|no|varchar(50)|default - 0. Document number. Equal to transaction ID by default.
+**document_date**|no|date|default - now. Document date.
+**sabor_kid**|no|int(10)|default - 0. Item contractor ID.
 **product_id**|yes|int(10)|default - 0.
 **measureId**|no|int(10)|default - 0.
-**price**|yes|double|default - 0. Цена продажи.
-**count**|yes|double|default - 0. Количество.
-:new:**currency_id**|no|int|default - национальная валюта. Валюта заказа (по умолчанию устанавливается валюта организации)
+**price**|yes|double|default - 0. Sell price.
+**count**|yes|double|default - 0. Quantity.
+:new:**currency_id**|no|int|default - national currency. Currency of the order (set by default same as company’s currency)
 
 ## Update status order
 ### Resource URL
