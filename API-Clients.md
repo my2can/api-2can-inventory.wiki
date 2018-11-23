@@ -6,7 +6,7 @@
 * [UPDATE client discount](#update-discount)
 
 ## History by id
-Получение истории транзакций по клиенту.
+Getting transactions history for the client.
 ### Resource URL
 `https://my2can.com/api/v1_clients.json`
 
@@ -17,8 +17,8 @@
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**id**|yes|int(10)|default = null. Идентификатор клиента. Primary key.
-**action**|yes|varchar|default = null. Функция history.
+**id**|yes|int(10)|default = null. Client ID. Primary key.
+**action**|yes|varchar|default = null. History function.
 
 ### Example Request
 ```
@@ -30,7 +30,7 @@ Content-Type: application/x-www-form-urlencoded
 ```
 
 ## List clients
-Получение списка клиентов. Если передать параметр timestamp то получим список пользователей измененных(добавленных) с момента времени переданного в timestamp. Максимально передается 1000 записей.
+Getting the list of clients. If timestamp parameter is translated, we will receive the list of users, added or modified since the moment defined in timestamp. Maximum is 1000 entries.
 ### Resource URL
 `https://my2can.com/api/v1_clients.json`
 
