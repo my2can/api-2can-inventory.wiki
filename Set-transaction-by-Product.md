@@ -123,7 +123,7 @@ Code|Description
 '10012'|Nomenclature with such ID does not exist
 '10013'|Translated measurement unit does not match with nomenclature
 '10014'|Measuring unit with such ID does not exist
-'10015'|ЦSelling price must contain figures only
+'10015'|Selling price must contain figures only
 '10016'|Purchase price must contain figures only
 '10017'|Number of items must contain figures only
 '10018'|Operation with such ID does not exist
