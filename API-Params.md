@@ -1,9 +1,10 @@
-Параметры номенклатуры
+Product nomenclature parameters
+
 * [Back API Introdution](Home)
 * [DELETE param](#delete-param)
 
 ## DELETE param
-Перед удалением проверяется параметр на наличие его в номенклатуре и остатках.
+Parameter is checked in product nomenclature and balance before deletion.
 
 ### Resource URL
 `https://my2can.com/api/v1_param.json`
@@ -15,7 +16,7 @@
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**id**|yes|bigint(10)|default = null. Идентификатор удаляемого параметра.
+**id**|yes|bigint(10)|default = null. ID of parameter that is being deleted.
 
 ### Example Request
 ```
@@ -37,6 +38,6 @@ Cache-Control: no-cache
 ### Error codes
 Code|Description
 ----|----
-'19001'|Параметр не найден
-'19002'|Параметр присутсвует в номенклатуре
-'19003'|Параметр присутсвует в остатках
+'19001'|Parameter not found
+'19002'|Parameter is in the nomenclature
+'19003'|Parameter is in the balance
