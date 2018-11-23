@@ -3,8 +3,8 @@
 * [GET device by DeviceID](#device-by-device-id)
 * [GET list device](#list-device)
 * [UPDATE Device](#update-device)
-* [Переактивация устройства](#reactivation-device)
-* [Создание нового устройства](#new-device)
+* [Device re-activation](#reactivation-device)
+* [Creating new device](#new-device)
 
 ## New device
 New device activation
@@ -52,7 +52,7 @@ Cache-Control: no-cache
 ```
 
 ## Device re-activation
-Переактивация устройства.
+Device re-activation.
 ### Resource URL 
 `https://my2can.com/api/v1_device.json`
 
