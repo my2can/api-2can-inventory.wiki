@@ -100,15 +100,15 @@ Cache-Control: no-cache
 * Response formats `JSON`
 * Requires authentication? `Yes`
 
-При получении инфорамии по возвратам в поле parent_transaction_id передается идентификатор транзакции по которой был произведен возврат
+On receiving data on return of goods, transaction ID for the transaction for which return is performed,  is sent to parent_transaction_id field.
 
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**period**|no|date period (Y-m-d - Y-m-d)| Период запрашиваемых дат проведения документа.
-**document_number**|no|varchar| Номер запрашиваемого документа, должен совпадать с периодом. выдаст все номера документов за указанный период, если период не указан, то выдет по текущей дате
+**period**|no|date period (Y-m-d - Y-m-d)| Requested period for the document.
+**document_number**|no|varchar| Number of requested document. Must match the period. It will display all documents for the specified period, if the period is undefined, documents will be displayed by current date.
 **device_id**|no|varchar(100)|identifier device
-**timestamp**|no|int(11)|default = 0. Получить данные с данной даты (Time Stamp формат - количество миллисекунд с 1 января 1970 года. Необходим для получения обновленных данных).
+**timestamp**|no|int(11)|default = 0. Receive data from set date. (Time Stamp format - number of milliseconds passed since January 1 1970. Required to refresh data).
 
 ### Example Request
 ```
@@ -257,7 +257,8 @@ Cache-Control: no-cache
 
 
 ## Set retrieve by transaction
-Операция возврата по ID транзакции
+Return of goods by transaction ID
+
 ### Resource URL
 `https://my2can.com/api/v1_transaction.json/3?action=setRetrieve`
 ### Resource Information
@@ -277,7 +278,7 @@ token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
 ```
 ### Example Result
-Возвращает идентификатор новой транзакции и сумму по транзакции
+Gives new transaction ID and transaction sum.
 ```JSON
 {
   "status": "success",
@@ -289,7 +290,7 @@ Cache-Control: no-cache
 ```
 
 ## Update ext data by transaction
-Метод обновления данных по платежной транзакции
+How to refresh payment transaction data
 ### Resource URL
 `https://my2can.com/api/v1_transaction.json/3?action=updateExtData`
 ### Resource Information
