@@ -32,8 +32,9 @@ Name|Require|Type|Description
 **username**|no|String(40)| ИName and surname for employee, performing the transaction. Accounted only in tow with employee email.
 **pay_type**|no|int(3)|default - 0 Payment type: 0 - cashless, 1 - cash, 2 - card
 **device_id**|no|varchar(100)|default - null Unique Device ID (register, terminal, etc) 
-:new:**currency**|no|int(10)|default - 1 Unique currency ID in the system. Currency of transaction (operation).
-:new:**course**|no|double|defauly - 1. Current exchange rate for the currency. If not translated, then system uses exchange rate set in personal account.
+**currency**|no|int(10)|default - 1 Unique currency ID in the system. Currency of transaction (operation).
+**course**|no|double|defauly - 1. Current exchange rate for the currency. If not translated, then system uses exchange rate set in personal account.
+:new:**personal_id**|no|varchar(100)|defauly - NULL. Personal ID Staff.
 **ext_data**|no|text|default - null json array with any set of data, e.g.: [{"transaction_id": 16334,"card_type":1, "card_number":****1212}]
 [**goods**](#goods-parameters)|no|array|default - null. Array of nomenclatures included in transaction. 
 
