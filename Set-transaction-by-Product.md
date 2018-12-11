@@ -24,8 +24,8 @@ Name|Require|Type|Description
 **operation_id**|yes|int(10)|НЕТ. [Operation ID](https://gist.github.com/stepun/1bafa9dd3ab9f100e74d#list-operations).
 **document_number**|no|String(10)|default Document number, by default - put into transaction number.
 **document_date**|no|Date(d.m.Y) or (YYYY-mm-dd)| Document date, by default set as current date. **If number and date of translated document match with ones already existing in the system, they will be added into an existing transaction!**
-:new:**document_number_r**|yes|String(10)|default Document number  for return of goods. It is obligatory for ‘exact return API’ operation
-:new:**document_date_r**|no|Date(d.m.Y) or (YYYY-mm-dd)| Date of document for return of goods. It is obligatory for ‘exact return API’ operation. 
+**document_number_r**|yes|String(10)|default Document number  for return of goods. It is obligatory for ‘exact return API’ operation
+**document_date_r**|no|Date(d.m.Y) or (YYYY-mm-dd)| Date of document for return of goods. It is obligatory for ‘exact return API’ operation. 
 **document_time**|no|String(10)|default (00:00:00) Document time.
 **susers_id**|no|int(10)|Employee, performing the transaction. System admin (first registered user) is set as default
 **email**|no|String(100)| Email for employee, performing the transaction. If no such email exists, a new email is created
