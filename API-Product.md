@@ -7,6 +7,7 @@
 * [DELETE Product](#delete-product)
 * [GET discount](#get-discount)
 * [GET discount contractor](#get-discount-contractor)
+* 🆕 [POST store prices](#post-store-prices)
 
 ## Product by id
 ### Resource URL
@@ -424,5 +425,34 @@ Cache-Control: no-cache
     "discount": 421
   },
   "base_id": 3
+}
+```
+
+## Post store prices
+Update prices by store.
+### Resource URL
+`https://my2can.com/api/v1_product.json`
+### Resource Information
+* Response formats `JSON`
+* Requires authentication? `Yes`
+
+### Example Request
+```
+POST /api/v1_product.json?action=setStorePrice HTTP/1.1
+Host: my2can.com
+token: 15da7169ee5272b97692ff680cab97f5
+Cache-Control: no-cache
+Content-Type: application/json
+
+{"goods":[{"product_id":"409","storage_id":"33","price_sp":120},{"product_id":"409","storage_id":"34","price_sp":100},{"product_id":"409","storage_id":"1","price_sp":366},{"product_id":"410","storage_id":"33","price_sp":170},{"product_id":"410","storage_id":"34","price_sp":150},{"product_id":"410","storage_id":"1","price_sp":186},{"product_id":"411","storage_id":"33","price_sp":220},{"product_id":"411","storage_id":"34","price_sp":200},{"product_id":"411","storage_id":"1","price_sp":306}]}
+```
+
+### Example Result
+```JSON
+{
+  "status": "success",
+  "data": 0,
+  "base_id": 1,
+  "spd_id": 7
 }
 ```
