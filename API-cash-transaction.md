@@ -1,5 +1,6 @@
 * [Back API Introdution](Home)
-* [GET list](#Get-list)
+* [GET list shift](#Get-list-shift)
+* [GET list operations](#Get-list-operations)
 * [ADD transaction](#add-transaction)
 
 ## Get list shift
@@ -22,7 +23,7 @@ token: 050603d3386ce979372833298a022c3a
 Host: my2can.com
 ```
 
-## Get list shift
+## Get list operations
 Getting list drawer operation.
 ### Resource URL
 `https://my2can.com/api/v1_cash.json`
