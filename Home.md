@@ -29,8 +29,9 @@ N|API|Description
 18|[API Kit]()|Kits
 19|[API Params](API-Params)|Product nomenclature settings
 20|[API Clients](API-Clients)|Clients
-21|[API Payment Types](API-Payment-Types)|Payment types :new:
-22|[API Email Send](API-email-send)|Send email to specified email address :new:
+21|[API Payment Types](API-Payment-Types)|Payment types 
+22|[API Email Send](API-email-send)|Send email to specified email address 
+23|[API Cash Transactions](API-cash-transaction)|Cash transactions :new:
 
 ***
 
