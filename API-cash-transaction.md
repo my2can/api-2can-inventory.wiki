@@ -2,10 +2,46 @@
 * [GET list](#Get-list)
 * [ADD transaction](#add-transaction)
 
-## Get list
-Getting list drawer operation or(and) shift.
+## Get list shift
+Getting list shift.
 ### Resource URL
 `https://my2can.com/api/v1_cash.json`
+### Parameters
+Name|Require|Type|Description
+----|----|----|----
+**action**|no|varchar|default = shift.
+**open_timestamp**|no|int|default = null. Timestamp open operation or range begin to end. See example.
+**close_timestamp**|no|int|default = null. Timestamp close operation or range begin to end. See example.
+**staff_id**|no|int|default = null. ID Staff by API Staff
+**device_serial**|no|varchar|default = null. Device serial number.
+
+### Example Request
+```
+GET /api/v1_cash.json?action=shift&open_timestamp[]=1549961430&open_timestamp[]=1549964430 HTTP/1.1
+token: 050603d3386ce979372833298a022c3a
+Host: my2can.com
+```
+
+## Get list shift
+Getting list drawer operation.
+### Resource URL
+`https://my2can.com/api/v1_cash.json`
+### Parameters
+Name|Require|Type|Description
+----|----|----|----
+**action**|yes|varchar|default = shift.
+**timestamp**|no|int|default = null. Timestamp operation or range begin to end. See example.
+**type**|no|int|default = null. Operation type must be 1 or 2.
+**reason**|no|int|default = null. The reason for the operation
+**shift_number**|no|varchar|default = null. Shift number.
+**device_serial**|no|varchar|default = null. Device serial number.
+
+### Example Request
+```
+GET /api/v1_cash.json?action=operations&timestamp[]=1549961430&timestamp[]=1549964430 HTTP/1.1
+token: 050603d3386ce979372833298a022c3a
+Host: my2can.com
+```
 
 ## Add transaction
 Add list or record shift or(and) drawer operation.
