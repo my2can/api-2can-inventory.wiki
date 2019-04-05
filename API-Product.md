@@ -211,7 +211,7 @@ $response = $client->getClient()->postApi('v1_product.json', null, null, $params
 
 ## Add list product
 ### Resource URL
-`https://my2can.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json?action=list`
 
 ### Resource Information
 * Response formats `JSON`
@@ -377,7 +377,7 @@ Cache-Control: no-cache
 ## Get discount
 Getting ID for client discount. In case there is no discount on the server, a new one will be created.
 ### Resource URL
-`https://my2can.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json?action=getDiscount`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -404,7 +404,7 @@ Cache-Control: no-cache
 ## Get contractor discount 
 Getting ID for contractor discount. In case there is no discount on the server, a new one will be created.
 ### Resource URL
-`https://my2can.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json?action=getDiscountContractor`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
