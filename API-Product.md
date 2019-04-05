@@ -431,7 +431,7 @@ Cache-Control: no-cache
 ## Post store prices
 Update prices by store.
 ### Resource URL
-`https://my2can.com/api/v1_product.json`
+`https://my2can.com/api/v1_product.json?action=setStorePrice`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
