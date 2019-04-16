@@ -61,7 +61,10 @@ Name|Require|Type|Description
 ### Valid Names
 Name|Description
 ----|----
-**country**|
+**country**|Organization country
+**timezone**|Organization timezone
+**organization**|description vields
+
 ### Example Request
 ```
 GET /api/v1_setting.json/country HTTP/1.1
