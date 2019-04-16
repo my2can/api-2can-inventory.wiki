@@ -267,7 +267,7 @@ name=test&device_model=test&is_available=1&storage_id=1&device_address=Andropova
 }
 ```
 
-## GET device by spd_id
+## GET device by spd id
 GET device description by spd_id
 
 ### Resource URL
