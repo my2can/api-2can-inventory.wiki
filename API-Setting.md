@@ -63,7 +63,7 @@ Name|Description
 ----|----
 **country**|Organization country
 **timezone**|Organization timezone
-**organization**|description vields
+**organization**|Description fields
 
 ### Example Request
 ```
