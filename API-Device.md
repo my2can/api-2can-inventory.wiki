@@ -5,6 +5,7 @@
 * [UPDATE Device](#update-device)
 * [Device re-activation](#reactivation-device)
 * [Creating new device](#new-device)
+* [GET device by spd_id](#get-device-by-spd-id)
 
 ## New device
 New device activation
@@ -265,3 +266,13 @@ name=test&device_model=test&is_available=1&storage_id=1&device_address=Andropova
     "data": "Затронуто строк 1"
 }
 ```
+
+## GET device by spd_id
+GET device description by spd_id
+
+### Resource URL
+`https://my2can.com/api/v1_device.json/<spd_id>?action=bySpdId`
+
+### Resource Information
+* Response formats `JSON`
+* Requires authentication? `Yes`
