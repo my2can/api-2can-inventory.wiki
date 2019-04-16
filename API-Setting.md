@@ -47,9 +47,9 @@ Content-Type: application/x-www-form-urlencoded
 
 
 ## GET setting by name
-Get the value of company setting using settings code (country – company’s country)
+Get the value by name settings ex. (country – company’s country)
 ### Resource URL
-`https://my2can.com/api/v1_setting.json/country`
+`https://my2can.com/api/v1_setting.json/<SETTING_NAME>`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
