@@ -1,6 +1,6 @@
 * [Back API Introdution](Home)
 * [GET list settings](#list-settings)
-* [GET setting](#get-setting)
+* [GET setting by name](#get-setting-by-name)
 
 ## List settings
 ### Resource URL
@@ -46,7 +46,7 @@ Content-Type: application/x-www-form-urlencoded
 ```
 
 
-## GET setting
+## GET setting by name
 Get the value of company setting using settings code (country – company’s country)
 ### Resource URL
 `https://my2can.com/api/v1_setting.json/country`
@@ -58,6 +58,10 @@ Name|Require|Type|Description
 ----|----|----|----
 **id**|no|varchar(20)|default = ''. Company settings code. The list of codes available in ‘List settings’ method
 
+### Valid Names
+Name|Description
+----|----
+**country**|
 ### Example Request
 ```
 GET /api/v1_setting.json/country HTTP/1.1
