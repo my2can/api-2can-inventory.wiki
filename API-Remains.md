@@ -92,6 +92,15 @@ Name|Require|Type|Description
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 
+### Product types
+ID|Description
+----|----
+1|Goods.
+2|Services
+3|Discount
+4|Kit
+5|Excise product
+
 ### Example Request
 ```
 GET /api/v1_remains.json?storage_id=1&page=2&count=2&type=1,2 HTTP/1.1
