@@ -17,6 +17,17 @@ Name|Require|Type|Description
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 
+### Payment types
+ID|Description
+----|----
+0|Non-cash
+1|Cash
+2|Bank card
+3|Incoming payments accounting
+4|Sberbank online
+5|Payment by link
+
+
 ### Example Request
 ```
 GET /api/v1_paytypes.json?page=0&count=2&timestamp=1474247810 HTTP/1.1
