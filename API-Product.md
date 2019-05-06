@@ -59,6 +59,17 @@ Cache-Control: no-cache
     }
 }
 ```
+
+## Product types
+ID|Description
+----|----
+1|Goods.
+2|Services
+3|Discount
+4|Kit
+5|Excise product
+
+
 ## List product
 ### Resource URL
 `https://my2can.com/api/v1_product.json`
