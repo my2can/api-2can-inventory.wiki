@@ -88,7 +88,7 @@ Name|Require|Type|Description
 ----|----|----|----
 **storage_id**|no|int(10)|identifier store. If storage_id = null get list remains in all stores.
 **product_id**|no|int(10)|identifier product. If product_id = null get list remains in all products.
-**type**|no|int(10)|identifier product Type. If type = null get list remains in all product types. Possible see **Product types**
+**type**|no|int(10)|identifier product Type. If type = null get list remains in all product types. Possible see **[Product types](API-Product#product-types)**
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 
