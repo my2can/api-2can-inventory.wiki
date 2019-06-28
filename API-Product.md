@@ -85,6 +85,7 @@ Name|Require|Type|Description
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 **date**|no|date(Y-m-d)|default = 0. Change the date. (2016-01-01)
 **storage_id**|no|int(10)|default = null. Storage identifier for requesting price set for the selected storage(price_sp)
+**timestamp**|no|int(10)|default = null. Optional parameter. The UTC timestamp for receiving updated (deleted isDel = 1) data from the specified time.
 
 ### Example Request
 ```
