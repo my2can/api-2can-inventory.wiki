@@ -88,51 +88,35 @@ Content-Type: application/x-www-form-urlencoded
   "data": {
     "collection": [
       {
-        "date": "2016-09-21",
-        "fax": "",
-        "id": 10,
-        "company_name": "Лип Инна Андреевна",
-        "phone": "850700",
-        "time": "09:48:19",
-        "company_address": "Ня, 1-41-11",
-        "company_address_fact": "Ня, 1-41-11",
-        "company_name_official": "Лип Инна Андреевна",
-        "vat_number": "333333",
-        "company_type_id": 1,
-        "swift": "",
-        "bank": "",
-        "description": "",
-        "ceo_name": "Лип Инна Андреевна",
-        "accountant_name": "Лип Инна Андреевна",
-        "city": "",
-        "corr_account": "",
-        "kpp": "",
-        "ogrn": "",
-        "account_number": "",
-        "external_id": "10",
-        "passport": "",
-        "discount": 0,
-        "timestamp": 1474433299
-      }
+        "id": 641,
+"phone": "123",
+"external_id": "642",
+"email": "stepun@cmail.com",
+"card_loyalty": "104",
+"okpo": "",
+"discount": 0,
+"ogrn": "",
+"kpp": "",
+"is_eq_address": 0,
+"date": "2019-07-17",
+"time": "20:47:19",
+"isDel": 0,
+"company_type_id": 2,
+"company_name": "ИП Стародубов",
+"company_address": "Минск, биновая, 67",
+"company_address_fact": "Минск, биновая, 67",
+"vat_number": "191402487",
+"ceo_name": "Стародубов",
+"accountant_name": "Стародубов",
+"account_number": "BY28UNBS30130089690040010933",
+"bank": "",
+"swift": "UNBSBY2X",
+"description": "организации",
+"timestamp": 1563385639
+}
     ],
     "total": 1,
-    "count": 1,
-    "handbooks": {
-      "company_types": [
-        {
-          "id": 1,
-          "naim": "Клиенты"
-        },
-        {
-          "id": 2,
-          "naim": "Организации"
-        },
-        {
-          "id": 3,
-          "naim": "Банки"
-        }
-      ]
-    }
+    "count": 1,    
   }
 }
 ```
