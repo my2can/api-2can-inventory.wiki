@@ -14,6 +14,7 @@ Name|Require|Type|Description
 ----|----|----|----
 **email**|yes|varchar(40)|Email
 **subdomain**|yes|varchar(100)|Client account subdomain
+**c_code**|yes|varchar(2)|Country code (RU)
 username|no|varchar(100)|Username
 phone|no|varchar(100)|User phone number
 config|no|varchar(100)|(Default 1)Configuration database number
