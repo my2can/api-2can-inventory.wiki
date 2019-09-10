@@ -19,7 +19,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-GET /api/v1_country.json
+GET /api/v1_country.json?page=0&count=1&timestamp=0
 Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
