@@ -36,6 +36,7 @@ Name|Require|Type|Description
 **course**|no|double|defauly - 1. Current exchange rate for the currency. If not translated, then system uses exchange rate set in personal account.
 :new:**personal_id**|no|varchar(100)|defauly - NULL. Personal ID Staff.
 **ext_data**|no|text|default - null json array with any set of data, e.g.: [{"transaction_id": 16334,"card_type":1, "card_number":****1212}]
+:new:**IDSDK**|no|varchar(100)|defauly - NULL. Ibox ID.
 [**goods**](#goods-parameters)|no|array|default - null. Array of nomenclatures included in transaction. 
 
 ### Goods parameters
