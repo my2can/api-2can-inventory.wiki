@@ -143,6 +143,13 @@ cset - Max allowed value 100
       "message": "The size of the cset parameter is out of range for Max allowed value: 100"
     }
 ```
+ID incorrect
+```
+    {
+      "code": "99004",
+      "message": "An invalid parameter was passed IDSDK2QW"
+    }
+```
 ### Error example
 ```
 Request:
