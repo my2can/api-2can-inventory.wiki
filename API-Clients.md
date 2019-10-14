@@ -1,6 +1,6 @@
 * [Back API Introdution](Home)
 * [GET clients history](#history-by-id)
-* [GET list clients](#list-company)
+* [GET list clients](#list-clients)
 * [ADD client](#add-client)
 * [UPDATE client](#update-client)
 * [UPDATE client discount](#update-discount)
