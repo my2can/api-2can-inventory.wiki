@@ -1,6 +1,6 @@
 * [Back API Introdution](Home)
-* [GET list product](#list-staff)
-* [GET list product](#get-staff-by-id)
+* [GET list staff](#list-staff)
+* [GET staff by id](#get-staff-by-id)
 
 ## List staff
 ### Resource URL
