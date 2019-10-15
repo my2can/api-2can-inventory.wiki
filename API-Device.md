@@ -1,5 +1,5 @@
 * [Back API Introdution](Home)
-* [PUT activation device](#activation-device)
+* [PUT activation device](#device-activation)
 * [GET device by DeviceID](#device-by-device-id)
 * [GET list device](#list-device)
 * [UPDATE Device](#update-device)
