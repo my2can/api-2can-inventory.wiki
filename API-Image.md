@@ -1,0 +1,1 @@
+POST /api/v1_image.json HTTP/1.1
