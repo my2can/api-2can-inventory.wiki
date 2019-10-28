@@ -7,7 +7,8 @@
 * [DELETE Product](#delete-product)
 * [GET discount](#get-discount)
 * [GET discount contractor](#get-discount-contractor)
-* 🆕 [POST store prices](#post-store-prices)
+* [POST store prices](#post-store-prices)
+* 🆕 [POST Images](#post-images)
 
 ## Product by id
 ### Resource URL
@@ -466,5 +467,54 @@ Content-Type: application/json
   "data": 0,
   "base_id": 1,
   "spd_id": 7
+}
+```
+
+## Post Images
+Upload image product to server
+### Resource URL
+`https://my2can.com/api/v1_image.json`
+
+### Example Request
+```
+POST /api/v1_image.json HTTP/1.1
+Host: my2can.com
+token: 15da7169ee5272b97692ff680cab97f5
+Cache-Control: no-cache
+Content-Type: multipart/form-data; boundary=X-INSOMNIA-BOUNDARY
+
+--X-INSOMNIA-BOUNDARY
+Content-Disposition: form-data; name="photo"; filename="1px.jpg"
+Content-Type: image/jpeg
+DATA
+--X-INSOMNIA-BOUNDARY
+Content-Disposition: form-data; name="product_id"
+135790
+--X-INSOMNIA-BOUNDARY--
+```
+
+### Parameters
+Name|Require|Type|Description
+----|----|----|----
+**product_id**|yes|int(10)|identifier product ID
+**photo**|yes|int(10)|Data image
+
+### Example Result
+```JSON
+{
+  "status": "success",
+  "data": {
+    "photo": {
+      "name": "8.jpg",
+      "type": "image\/jpeg",
+      "tmp_name": "\/tmp\/phpXUnzv1",
+      "error": 0,
+      "size": 19801
+    },
+    "foto": "https:\/\/lexunsklimages.s3.amazonaws.com\/unknown_user\/5da8725719f25.jpg",
+    "s3_key": "unknown_user\/5da8725719f25.jpg"
+  },
+  "base_id": 3,
+  "spd_id": 3
 }
 ```
