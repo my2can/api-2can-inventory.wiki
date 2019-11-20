@@ -181,6 +181,7 @@ Name|Require|Type|Description
 **stnds**|no|Int(2)|default - 0 VAT value for the nomenclature
 **category_name**|no|String(80)| Category name, creates new in root if no such name exists 
 **groups**|no|Array()|default = null. Categories an Properties related with product.
+**sppr_id**|no|Int(10)|default - 1. PPR.
 
 ### Example Request
 ```
@@ -318,6 +319,7 @@ Name|Require|Type|Description
 **stnds**|no|Int(2)|default - 0 VAT value for the nomenclature
 **category_name**|no|String(80)| Category name, creates new in root if no such name exists
 **groups**|no|Array()|default = null. Categories an Properties related with product. Example: {"2":"927","4":"922"} where 2 or 4 = [handbook=>levels=>id](abc58553c1a7c98640dd#list-groups) and 927 or 922 = [groups=>collection=>id](abc58553c1a7c98640dd#list-groups)
+**sppr_id**|no|Int(10)|default - 1. PPR.
 
 
 ### Example Request
