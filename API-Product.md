@@ -253,6 +253,8 @@ Name|Require|Type|Description
 **uparams**|no|varchar(500)|default - null. List of accounting parameters, separated by colon ":". Example: ‘Serial number:Best before date’
 **params**|no|varchar(500)|default - null. List of non-accounting parameters, separated by colon, parameter values are translated using delimiter  "=>". Example: 'Color=>blue:Weight=>100g'
 **property**|no|varchar(200)|default - null. Nomenclature properties, available properties and their values must be translated in properties array.
+**sppr_id**|no|Int(10)|default - 1. PPR.
+
 
 ### List properties
 Name|Require|Type|Description
@@ -343,7 +345,8 @@ $params = [
     'groups' => [2 => 927, 4 => 927],
     'external_id' => '2D0021',
     'barcode' => '7100000000148',
-    'stnds'   => 5
+    'stnds'   => 5,
+    'sppr_id'   => 1
 ];
 $response = $client->getClient()->putApi('v1_product.json/22', null, null, $params);
 ```
