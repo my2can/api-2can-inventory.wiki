@@ -7,7 +7,7 @@
 * [DELETE Product](#delete-product)
 * [GET discount](#get-discount)
 * [GET discount contractor](#get-discount-contractor)
-* [GET advance payment](#get-advance-payment)
+* 🆕 [GET advance payment](#get-advance-payment)
 * [POST store prices](#post-store-prices)
 * 🆕 [POST Images](#post-images)
 
