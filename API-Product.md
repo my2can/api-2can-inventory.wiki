@@ -7,6 +7,7 @@
 * [DELETE Product](#delete-product)
 * [GET discount](#get-discount)
 * [GET discount contractor](#get-discount-contractor)
+* [GET advance payment](#get-advance-payment)
 * [POST store prices](#post-store-prices)
 * 🆕 [POST Images](#post-images)
 
@@ -441,6 +442,33 @@ Cache-Control: no-cache
   "status": "success",
   "data":{
     "discount": 421
+  },
+  "base_id": 3
+}
+```
+
+## Get advance payment
+Getting ID for advance payment. In case there is no advance payment on the server, a new one will be created.
+### Resource URL
+`https://my2can.com/api/v1_product.json?action=getAdvancePayment`
+### Resource Information
+* Response formats `JSON`
+* Requires authentication? `Yes`
+
+### Example Request
+```
+GET /api/v1_product.json?action=getAdvancePayment HTTP/1.1
+Host: my2can.com
+token: 15da7169ee5272b97692ff680cab97f5
+Cache-Control: no-cache
+```
+
+### Example Result
+```JSON
+{
+  "status": "success",
+  "data":{
+    "ADVANCE_PAYMENT": 3
   },
   "base_id": 3
 }
