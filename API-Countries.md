@@ -1,5 +1,23 @@
 * [Back API Introdution](Home)
+* [GET list countries not auth](#list-country-not-auth)
 * [GET list countries](#list-country)
+
+## List country not auth
+Getting the list of countries.
+### Resource URL
+`https://my2can.com/api/v1_global_country.json`
+
+### Resource Information
+* Response formats `JSON`
+* Requires authentication? `Yes`
+
+### Example Request
+```
+GET /api/v1_global_country.json
+Host: my2can.com
+Cache-Control: no-cache
+Content-Type: application/json
+```
 
 ## List country
 Getting the list of countries.
