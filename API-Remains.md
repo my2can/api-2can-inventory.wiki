@@ -348,6 +348,7 @@ Name|Require|Type|Description
 ----|----|----|----
 **action**|yes|int(10)|identifier action. Must be byProductIds.
 **ids**|yes|int(10)|identifier products.
+**storage_id**|no|int(10)|identifier store.
 **locale**|no|String(5)|Locale.
 
 ### Example Request
