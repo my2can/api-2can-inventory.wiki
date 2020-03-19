@@ -2,6 +2,7 @@
 * [GET remains by id](#remains-by-id)
 * [GET list remains by store](#list-remains-by-store)
 * [Remains operations](#remains-operations)
+* [GET list remains by product ids](#list-remains-by-product-ids)
 
 ## Remains by id
 ### Resource URL
@@ -332,4 +333,27 @@ $params = [
     ],
 ];
 $response = $client->getClient()->postApi('v1_remains.json', null, null, $params);
+```
+
+## List remains by Prodcutc ids
+Release v0106
+### Resource URL
+`https://my2can.com/api/v1_remains.json`
+### Resource Information
+* Response formats `JSON`
+* Requires authentication? `Yes`
+
+### Parameters
+Name|Require|Type|Description
+----|----|----|----
+**action**|yes|int(10)|identifier action. Must be byProductIds.
+**ids**|yes|int(10)|identifier products.
+**locale**|no|String(5)|Locale.
+
+### Example Request
+```
+GET /api/v1_remains.json?action=byProductIds&ids=71,72&locale=en_US HTTP/1.1
+Host: my2can.com
+token: e1ec049b388fbc7f2f9dca44dcbfde06
+Cache-Control: no-cache
 ```
