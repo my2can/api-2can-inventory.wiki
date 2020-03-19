@@ -83,6 +83,7 @@ ID|Description
 Name|Require|Type|Description
 ----|----|----|----
 **type**|no|int(10)|identifier product Type. If type = null get list remains in all product types. Possible **[Product types](API-Product#product-types)**
+**ids**|no|int(10)|identifier product list.
 **page**|no|int(10)|default = 0. Page.
 **count**|no|int(10)|default = 1000. Count models in page. Limit max *1000 models* in one request!
 **date**|no|date(Y-m-d)|default = 0. Change the date. (2016-01-01)
