@@ -335,7 +335,7 @@ $params = [
 $response = $client->getClient()->postApi('v1_remains.json', null, null, $params);
 ```
 
-## List remains by Prodcutc ids
+## List remains by product ids
 Release v0106
 ### Resource URL
 `https://my2can.com/api/v1_remains.json`
