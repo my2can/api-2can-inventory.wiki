@@ -100,10 +100,10 @@ Cache-Control: no-cache
 ```
 
 
-## Device activation
+## Activation device
 Device activation.
 ### Resource URL 
-`https://my2can.com/api/v1_auth.json`
+`https://my2can.com/api/v2_auth.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -119,7 +119,7 @@ device_address|no|varchar(200)|Point of sale address (available starting with v.
 
 ### Example Request
 ```
-PUT /api/v1_auth.json/FC5N46C8?action=device HTTP/1.1
+PUT /api/v2_auth.json/FC5N46C8?action=device HTTP/1.1
 Host: my2can.com
 Cache-Control: no-cache
 ```
@@ -140,7 +140,7 @@ Code|Description
 
 ## Device by device id
 ### Resource URL
-`https://my2can.com/api/v1_device.json`
+`https://my2can.com/api/v2_device.json`
 
 ### Resource Information
 * Response formats `JSON`
@@ -154,7 +154,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-GET /api/v1_device.json/445D-123-FG2 HTTP/1.1
+GET /api/v2_device.json/445D-123-FG2 HTTP/1.1
 Host: my2can.com
 token: e1ec049b388fbc7f2f9dca44dcbfde06
 Cache-Control: no-cache
@@ -183,7 +183,7 @@ Cache-Control: no-cache
 
 ## List device
 ### Resource URL
-`https://my2can.com/api/v1_device.json`
+`https://my2can.com/api/v2_device.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -197,7 +197,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-GET /api/v1_device.json?page=0&count=100&timestamp=1486097971 HTTP/1.1
+GET /api/v2_device.json?page=0&count=100&timestamp=1486097971 HTTP/1.1
 Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
@@ -231,7 +231,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## Update device
 ### Resource URL
-`https://my2can.com/api/v1_device.json/<spd_id>`
+`https://my2can.com/api/v2_device.json/<spd_id>`
 
 ### Resource Information
 * Response formats `JSON`
@@ -250,7 +250,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-PUT /api/v1_device.json/12 HTTP/1.1
+PUT /api/v2_device.json/12 HTTP/1.1
 Host: my2can.com
 token: 61e76bf664a0597144194eeee660cdc9
 Cache-Control: no-cache
@@ -271,7 +271,7 @@ name=test&device_model=test&is_available=1&storage_id=1&device_address=Andropova
 GET device description by spd_id
 
 ### Resource URL
-`https://my2can.com/api/v1_device.json/<spd_id>?action=bySpdId`
+`https://my2can.com/api/v2_device.json/<spd_id>?action=bySpdId`
 
 ### Resource Information
 * Response formats `JSON`
