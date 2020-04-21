@@ -191,9 +191,20 @@ POST /api/v1_product.json HTTP/1.1
 Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
-Content-Type: application/x-www-form-urlencoded
+Content-Type: application/json
 
-vendor=adidas&sku=ad101&name=%D0%A5%D1%83%D0%B4%D0%B8&measureId=102&price=10&price_p=100&picture=https%3A%2F%2Fsklimages.s3.amazonaws.com%2Fgood.png&groups=%7B%222%22%3A%22927%22%2C%224%22%3A%22922%22%7D&external_id=20021
+{
+    "vendor": "Луч",
+    "sku": "ad101",
+    "name": "Тoвар 4",
+    "measureId": 101,
+    "price": 10,
+    "price_p": 20,
+    "picture": "https://sklimages.s3.amazonaws.com/good.png",
+    "external_id": "3388W3",
+    "stnds": 20,
+    "barcode": "7100000000148"
+}
 ```
 
 ### Example Request for [snc-sdk-php](https://github.com/stepun/snc-sdk-php)
