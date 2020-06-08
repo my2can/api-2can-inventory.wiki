@@ -66,7 +66,7 @@ Content-Type: application/json
       "PRIVATE_KEY": "eb789d3af2f70458111d6d1bf8bc40ec",
       "spd_id": 1
     },
-    "url": "http:\/\/example210.sklad.test"
+    "url": "http:\/\/example12.my2can.com"
   },
   "base_id": 40
 }
