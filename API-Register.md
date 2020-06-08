@@ -27,9 +27,25 @@ timezone|no|varchar(100)|Timezone
 POST /api/v1_register.json HTTP/1.1
 Host: my2can.com
 Cache-Control: no-cache
-Content-Type: application/x-www-form-urlencoded
-
-email=example2%40gmail.com&subdomain=example2&phone=example2&username=example2&config=1&locale=en_US&currency_code=RUB&timezone=Europe%2FAmsterdam
+Content-Type: application/json
+{
+	"email": "example12@gmail.com",
+	"subdomain": "example2",
+	"phone": "example2",
+	"username": "example2",
+	"config": 4,
+	"locale": "en_US",
+	"currency_code": "RUB",
+	"timezone": "Europe/Amsterdam",
+	"device": {
+		"name": "NEW DEVICE",
+		"device_model": "SUNMI11",
+		"device_model": "BEST MODEL",
+		"storage_id": 1,
+		"device_id": "SUPER ID",
+		"is_available": 1		
+	}
+}
 ```
 ### Example Result
 ```JSON
@@ -37,15 +53,22 @@ email=example2%40gmail.com&subdomain=example2&phone=example2&username=example2&c
   "status": "success",
   "data": {
     "keys": {
-      "PUBLIC_KEY": "3467ae6780bd2b428dfbe8b8ae1dde82",
-      "PRIVATE_KEY": "0310cce550584e90d2102f11f3da1113"
+      "PUBLIC_KEY": "9452a073ebdfd26dadd95cc861a35833",
+      "PRIVATE_KEY": "f0406fb58162d6d4b1f9f5a8e2cecd8e",
+      "spd_id": 0
     },
     "user": {
-      "email": "example2@gmail.com",
+      "email": "example12@gmail.com",
       "username": "example2"
     },
-    "url": "http://example2.my2can.com"
-  }
+    "device": {
+      "PUBLIC_KEY": "60983ec6e5510f583fdac824905625de",
+      "PRIVATE_KEY": "eb789d3af2f70458111d6d1bf8bc40ec",
+      "spd_id": 1
+    },
+    "url": "http:\/\/example210.sklad.test"
+  },
+  "base_id": 40
 }
 ```
 
