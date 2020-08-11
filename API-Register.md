@@ -1,7 +1,7 @@
 Registering new client database. Admin password is sent to defined email on registration.
 
 * [Back API Introdution](Home)
-* [Check EMAIL](Home)
+* :new: [Check EMAIL](#check-email)
 
 ### Resource URL 
 `https://my2can.com/api/v1_register.json`
@@ -96,3 +96,53 @@ Code|Description
 }
 ```
 
+## Check EMAIL
+
+### Resource URL
+`https://my2can.com/api/v1_register.json?action=checkEmail&locale=en_US`
+
+### Resource Information
+* Response formats `JSON`
+* Requires authentication? `Yes`
+
+### Parameters
+Name|Require|Type|Description
+----|----|----|----
+**email**|yes|varchar(50)|
+
+### Example Request
+```
+PUT https://my2can.com/api/v1_register.json?action=checkEmail&locale=en_US HTTP/1.1
+Content-Type: application/json
+
+{"email": "test@gmail.com"}
+```
+
+### Example Result
+```JSON
+{
+  "status": "success",
+  "data": "test@gmail.com"
+}
+```
+
+### Error codes
+Code|Description
+----|----
+'13001'|This email is already used
+'13002'|Invalid email format test@gmail.com22
+'99003'|equired parameter was not given email
+
+####Example error response
+```JSON
+{
+    "errors": [
+    {
+      "code": "13001",
+      "message": "This email is already used"
+    }
+  ],
+  "status": "fail",
+  "message": "This email is already used"
+}
+```
