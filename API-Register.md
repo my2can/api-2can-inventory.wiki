@@ -1,6 +1,7 @@
 Registering new client database. Admin password is sent to defined email on registration.
 
 * [Back API Introdution](Home)
+* [Check EMAIL](Home)
 
 ### Resource URL 
 `https://my2can.com/api/v1_register.json`
@@ -94,3 +95,4 @@ Code|Description
   "message": "Такой email уже зарегистрирован в системе!"
 }
 ```
+
