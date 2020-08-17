@@ -40,3 +40,11 @@ Content-Type: application/json
   }
 }
 ```
+
+### Error codes
+Code|Description
+----|----
+'99003'|Required parameter was not given
+'99006'|The parameter does not match the required type
+'15005'|Country code not found
+'15006'|Timezone list not found
