@@ -112,7 +112,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-PUT https://my2can.com/api/v1_register.json?action=checkEmail&locale=en_US HTTP/1.1
+POST https://my2can.com/api/v1_register.json?action=checkEmail&locale=en_US HTTP/1.1
 Content-Type: application/json
 
 {"email": "test@gmail.com"}
