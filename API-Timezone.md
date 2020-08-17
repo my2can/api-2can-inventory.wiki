@@ -13,7 +13,7 @@ Getting the list of timezones.
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**country_code**|no|int(10)|default = 0. Receive data from set date. (Time Stamp format - number of milliseconds passed since January 1 1970. Required to refresh data).
+**country_code**|no|int(10)|
 
 ### Example Request
 ```
