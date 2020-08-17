@@ -13,7 +13,7 @@ Getting the list of timezones.
 ### Parameters
 Name|Require|Type|Description
 ----|----|----|----
-**country_code**|no|int(10)|
+**country_code**|no|varchar(2)|
 
 ### Example Request
 ```
