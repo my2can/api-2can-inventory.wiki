@@ -34,9 +34,9 @@ Name|Require|Type|Description
 **device_id**|no|varchar(100)|default - null Unique Device ID (register, terminal, etc) 
 **currency**|no|int(10)|default - 1 Unique currency ID in the system. Currency of transaction (operation).
 **course**|no|double|defauly - 1. Current exchange rate for the currency. If not translated, then system uses exchange rate set in personal account.
-:new:**personal_id**|no|varchar(100)|defauly - NULL. Personal ID Staff.
+**personal_id**|no|varchar(100)|defauly - NULL. Personal ID Staff.
 **ext_data**|no|text|default - null json array with any set of data, e.g.: [{"transaction_id": 16334,"card_type":1, "card_number":****1212}]
-:new:**IDSDK**|no|varchar(100)|defauly - NULL. Ibox ID.
+**IDSDK**|no|varchar(100)|defauly - NULL. Ibox ID.
 [**goods**](#goods-parameters)|no|array|default - null. Array of nomenclatures included in transaction. 
 
 ### Goods parameters
@@ -53,7 +53,7 @@ Name|Require|Type|Description
 **remains_barcode**|no|String(15)|default - '' Container barcode
 **stnds**|no|Int(2)|default - 0 VAT rate
 **sumnds**|no|double|default - 0 VAT sum
-**tax_type**|no|Int(2)|default - 1 Include Tax in item price, 2 - Add Tax to item price
+:new:**tax_type**|no|Int(2)|default - 1 Include Tax in item price, 2 - Add Tax to item price (version 4.0)
 **properties**|no|array|default - null. Properties array ```{0:{value_id:935, level_id:2}}``` where value_id is an ID for property [data:collection:id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups), level_id - is a level ID for property tree [data:collection:level_id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups)
 **sppr_id**|no|Int(10)|default - 1. PPR.
 
