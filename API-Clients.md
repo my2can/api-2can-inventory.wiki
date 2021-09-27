@@ -134,6 +134,7 @@ Content-Type: application/x-www-form-urlencoded
             "company_type_id": 1,
             "company_name": "Федор Тяпкин",
             "company_address": "РФ Москва",
+            "vat_number": 191402487,
             "timestamp": 1510043895        
         }
     }
@@ -158,6 +159,7 @@ Name|Require|Type|Description
 **discount**|no|varchar(15)|default = null. Client’s personal discount, from 0 to 99.
 **phone**|yes|varchar(20)|default = null. Client’s cellphone number.
 **external_id**|no|varchar(100)|default = null. External ID.
+**vat_number**|no|varchar(15)|default = null. Company VAT number.
 
 ### Example Request
 ```
