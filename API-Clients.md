@@ -74,6 +74,7 @@ Content-Type: application/x-www-form-urlencoded
         "company_type_id": 1,
         "company_name": "Федор Тяпкин",
         "company_address": "",
+        "vat_number": 191402487,
         "timestamp": 1510042507
       }
     ],
@@ -102,6 +103,7 @@ Name|Require|Type|Description
 **city**|no|varchar(18)|default = null. City or any locality.
 **external_id**|no|varchar(100)|default = null. External ID.
 **email**|no|varchar(100)|default = null. Client’s email.
+**vat_number**|yes|varchar(15)|default = null. Client VAT number.
 
 ### Example Request
 ```
