@@ -32,12 +32,18 @@ Content-Type: application/x-www-form-urlencoded
     "status": "success",
     "data": {
         "model": {
-            "id": 101,
-            "measure_short_name": "ШТ",
-            "measure_full_name": "ШТУКА",
-            "localization_key_short_name": "MEASURES_PCS_SHORT",
-            "localization_key_full_name": "MEASURES_PCS_FULL",
-            "fraction_digits_number": 3
+        "localization_key_short_name": "MEASURES_PCS_SHORT",
+        "localization_key_full_name": "MEASURES_PCS_FULL",
+        "fraction_digits_number": 3,
+        "id": 101,
+        "measure_short_name": "ШТ",
+        "measure_full_name": "ШТУКА",
+        "date": "2021-10-01",
+        "time": "17:48:21",
+        "fiscal_value": 0,
+        "fiscal_descr": "",
+        "fiscal_print": "шт. или ед.",
+        "timestamp": 1633099701
         }
     }
 }
@@ -71,22 +77,34 @@ Content-Type: application/x-www-form-urlencoded
     "status": "success",
     "data": {
         "collection": [
-            {
-                "id": 101,
-                "measure_short_name": "ШТ",
-                "measure_full_name": "ШТУКА",
-                "localization_key_short_name": "MEASURES_PCS_SHORT",
-                "localization_key_full_name": "MEASURES_PCS_FULL",
-                "fraction_digits_number": 3
-            },
-            {
-                "id": 102,
-                "measure_short_name": "БЛО",
-                "measure_full_name": "БЛОК",
-                "localization_key_short_name": "MEASURES_BLOCK_SHORT",
-                "localization_key_full_name": "MEASURES_BLOCK_FULL",
-                "fraction_digits_number": 3
-            }
+                  {
+        "localization_key_short_name": "MEASURES_PCS_SHORT",
+        "localization_key_full_name": "MEASURES_PCS_FULL",
+        "fraction_digits_number": 3,
+        "id": 101,
+        "measure_short_name": "ШТ",
+        "measure_full_name": "ШТУКА",
+        "date": "2021-10-01",
+        "time": "17:48:21",
+        "fiscal_value": 0,
+        "fiscal_descr": "",
+        "fiscal_print": "шт. или ед.",
+        "timestamp": 1633099701
+      },
+      {
+        "localization_key_short_name": "MEASURES_METER_SHORT",
+        "localization_key_full_name": "MEASURES_METER_FULL",
+        "fraction_digits_number": 3,
+        "id": 201,
+        "measure_short_name": "М",
+        "measure_full_name": "МЕТР",
+        "date": "2021-10-01",
+        "time": "17:48:21",
+        "fiscal_value": 22,
+        "fiscal_descr": "Метр",
+        "fiscal_print": "м",
+        "timestamp": 1633099701
+      }
         ],
         "total": 61,
         "count": 2
