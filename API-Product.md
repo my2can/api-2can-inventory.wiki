@@ -45,6 +45,8 @@ Cache-Control: no-cache
             "price_p": 100,
             "price": 110,
             "measureId": "101",
+            "measurePID": "125",
+            "measureFactor": 10,
             "name": "Худи112",
             "external_id": "2D0021",
             "date": "2015-05-14",
@@ -116,6 +118,8 @@ Content-Type: application/x-www-form-urlencoded
                 "price4": 0,
                 "price5": 0,
                 "measureId": 101,
+                "measurePID": "125",
+                "measureFactor": 10,
                 "name": "СЕРА АВЗ МЕДИЦИНСКАЯ 2,5Г",
                 "external_id": "104293",
                 "date": "2016-05-06",
@@ -140,6 +144,8 @@ Content-Type: application/x-www-form-urlencoded
                 "price_p": 100,
                 "price": 10,
                 "measureId": "101",
+                "measurePID": "125",
+                "measureFactor": 10,
                 "name": "трусы",
                 "external_id": 15,
                 "date": "2015-04-14",
@@ -175,6 +181,8 @@ Name|Require|Type|Description
 **vendor**|no|varchar(50)|default = null. vendor product.
 **name**|no|varchar(50)|default = null. name product.
 **measureId**|yes|int(10)|default = null.  Measure identifier.
+**measurePID**|yes|int(10)|default = null.  Additional unit of measure.
+**measureFactor**|yes|int(10)|default = null. Quantity in terms of the basic unit of measure.
 **price**|no|double|default = 0. Recommendet selling price.
 **price_p**|no|double|default = 0. Purchase price.
 **picture**|no|varchar(255)|default = null. URL picture. Picture moved to Amazone S3 stream service.
@@ -198,6 +206,8 @@ Content-Type: application/json
     "sku": "ad101",
     "name": "Тoвар 4",
     "measureId": 101,
+    "measurePID": 125,
+    "measureFactor": 10,
     "price": 10,
     "price_p": 20,
     "picture": "https://sklimages.s3.amazonaws.com/good.png",
@@ -257,6 +267,8 @@ Name|Require|Type|Description
 **vendor**|no|varchar(50)|default = null. vendor product.
 **name**|no|varchar(50)|default = null. name product.
 **measureId**|yes|int(10)|default = null.  Measure identifier.
+**measurePID**|yes|int(10)|default = null.  Additional unit of measure.
+**measureFactor**|yes|int(10)|default = null. Quantity in terms of the basic unit of measure.
 **price**|no|double|default = 0. Recommendet selling price.
 **price_p**|no|double|default = 0. Purchase price.
 **picture**|no|varchar(255)|default = null. URL picture. Picture moved to Amazone S3 stream service.
@@ -324,6 +336,8 @@ Name|Require|Type|Description
 **vendor**|no|varchar(50)|default = null. vendor product.
 **name**|no|varchar(50)|default = null. name product.
 **measureId**|yes|int(10)|default = null.  Measure identifier.
+**measurePID**|yes|int(10)|default = null.  Additional unit of measure.
+**measureFactor**|yes|int(10)|default = null. Quantity in terms of the basic unit of measure.
 **price**|no|double|default = 0. Recommendet selling price.
 **price_p**|no|double|default = 0. Purchase price.
 **picture**|no|varchar(255)|default = null. URL picture. Picture moved to Amazone S3 stream service.
