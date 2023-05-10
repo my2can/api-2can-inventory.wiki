@@ -192,6 +192,8 @@ Name|Require|Type|Description
 **category_name**|no|String(80)| Category name, creates new in root if no such name exists 
 **groups**|no|Array()|default = null. Categories an Properties related with product.
 **sppr_id**|no|Int(10)|default - 1. PPR.
+**store_prices**|no|Array()|default = null. Array of values "store_prices": {"1": 10, "2": 20} where "1": 10 is the store ID - 10 is the sale price in this warehouse
+**store_discount_prices**|no|Array()|default = null. Array of values "store_discount_prices": {"1": 9, "2": 19} where "1": 9 is the warehouse ID - 9 is the sale price at a discount in this warehouse
 
 ### Example Request
 ```
@@ -213,7 +215,9 @@ Content-Type: application/json
     "picture": "https://sklimages.s3.amazonaws.com/good.png",
     "external_id": "3388W3",
     "stnds": 20,
-    "barcode": "7100000000148"
+    "barcode": "7100000000148",
+    "store_prices": {"1": 10, "2": 20},
+    "store_discount_prices": {"1": 9, "2": 19}
 }
 ```
 
