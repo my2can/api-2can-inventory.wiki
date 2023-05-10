@@ -284,7 +284,8 @@ Name|Require|Type|Description
 **params**|no|varchar(500)|default - null. List of non-accounting parameters, separated by colon, parameter values are translated using delimiter  "=>". Example: 'Color=>blue:Weight=>100g'
 **property**|no|varchar(200)|default - null. Nomenclature properties, available properties and their values must be translated in properties array.
 **sppr_id**|no|Int(10)|default - 1. PPR.
-
+**store_prices**|no|Array()|default = null. Array of values "store_prices": {"1": 10, "2": 20} where "1": 10 is the store ID - 10 is the sale price in this warehouse
+**store_discount_prices**|no|Array()|default = null. Array of values "store_discount_prices": {"1": 9, "2": 19} where "1": 9 is the warehouse ID - 9 is the sale price at a discount in this warehouse
 
 ### List properties
 Name|Require|Type|Description
@@ -351,17 +352,25 @@ Name|Require|Type|Description
 **category_name**|no|String(80)| Category name, creates new in root if no such name exists
 **groups**|no|Array()|default = null. Categories an Properties related with product. Example: {"2":"927","4":"922"} where 2 or 4 = [handbook=>levels=>id](abc58553c1a7c98640dd#list-groups) and 927 or 922 = [groups=>collection=>id](abc58553c1a7c98640dd#list-groups)
 **sppr_id**|no|Int(10)|default - 1. PPR.
-
+**store_prices**|no|Array()|default = null. Array of values "store_prices": {"1": 10, "2": 20} where "1": 10 is the store ID - 10 is the sale price in this warehouse
+**store_discount_prices**|no|Array()|default = null. Array of values "store_discount_prices": {"1": 9, "2": 19} where "1": 9 is the warehouse ID - 9 is the sale price at a discount in this warehouse
 
 ### Example Request
 ```
 PUT /api/v1_product.json/22 HTTP/1.1
 Host: my2can.com
 token: 61e76bf664a0597144194eeee660cdc9
-Cache-Control: no-cache
-Content-Type: application/x-www-form-urlencoded
+Accept: application/json
+Content-Type: application/json
 
-vendor=adidas&sku=ad101&name=%D0%A5%D1%83%D0%B4%D0%B81&measureId=101&price=10&price_p=100&picture=http%3A%2F%2Fdasonlightinginc.com%2Fuploads%2F2%2F9%2F4%2F2%2F2942625%2F4781952_orig.jpg&groups=%7B%222%22%3A%22927%22%2C%224%22%3A%22922%22%7D&external_id=20021
+{
+  "name": "ddttt1234",
+  "measureId": 101,
+  "measurePID": 125,
+  "measureFactor": 10,
+  "store_prices": {"1": 111, "2": 200},
+  "store_discount_prices": {"1": 91, "2": 19}
+}
 ```
 
 ### Example Request for [snc-sdk-php](https://github.com/stepun/snc-sdk-php)
