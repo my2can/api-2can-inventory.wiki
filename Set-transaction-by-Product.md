@@ -60,10 +60,7 @@ Name|Require|Type|Description
 ### Example Request
 ### Example Request for [snc-sdk-php](https://github.com/stepun/snc-sdk-php)
 ```PHP
-/**
- * Операция "продажа" (operation_id == 3) остатков на "Основной склад" (storage_id == 1)
- */
-#### Продажа
+#### SELL operation "operation_id == 3"
 POST https://my2can.com/api/v1_product.json?action=setTransaction
 Accept: application/json
 Content-Type: application/json
