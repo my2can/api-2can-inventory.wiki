@@ -63,40 +63,29 @@ Name|Require|Type|Description
 /**
  * Операция "продажа" (operation_id == 3) остатков на "Основной склад" (storage_id == 1)
  */
-$client = new SyncSnc();
-$params = [
-    'sabor_kid'     => 26,
-    'sabor_rid'     => 1,
-    'storage_id '   => 1,
-    'operation_id'  => 1,
-    'document_number' => '',
-    'document_date' => '28.11.2015',
-    'device_id' => 'DR5000',
-    'ext_data' => json_encode(["card_type" => "Visa"])
-    'goods'         => [
-        [
-            'product_id'    => 317,
-            'measureId'     => 106,
-            'price_p'       => 350,
-            'price'         => 520,
-            'count'         => 1,
-            'remains_barcode'       => '7100000000147',
-            'stnds'         => 10,
-            'properties'    => [['value_id' => 576, 'level_id' => 2]],
-        ],
-        [
-            'product_id'    => 317,
-            'measureId'     => 106,
-            'price_p'       => 350,
-            'price'         => 520,
-            'count'         => 2,
-            'remains_barcode'       => '7100000000148',
-            'stnds'         => 10,
-            'properties'    => [['value_id' => 577, 'level_id' => 2]],
-        ],
-    ],
-];
-$response = $client->getClient()->postApi('v1_product.json?action=setTransaction', null, null, $params);
+#### Продажа
+POST https://my2can.com/api/v1_product.json?action=setTransaction
+Accept: application/json
+Content-Type: application/json
+token: {{token}}
+
+{
+  "document_date": "2023-08-17",
+  "document_number": "SELL01",
+  "goods": [
+   {
+      "product_id": 1596,
+      "price": 38,
+      "currency": 1,
+      "count": 1,
+      "stnds": 20,
+      "properties":{"3":{"list":"33,36"}}
+    }
+  ],
+  "operation_id": 3,
+  "pay_type": 1,
+  "storage_id": 1
+}
 ```
 
 ### Example Result
