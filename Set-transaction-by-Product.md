@@ -54,7 +54,7 @@ Name|Require|Type|Description
 **stnds**|no|Int(2)|default - 0 VAT rate
 **sumnds**|no|double|default - 0 VAT sum
 :new:**tax_type**|no|Int(2)|default - 1 Include Tax in item price, 2 - Add Tax to item price (version 4.0)
-**properties**|no|array|default - null. Properties array ```{0:{value_id:935, level_id:2}}``` where value_id is an ID for property [data:collection:id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups), level_id - is a level ID for property tree [data:collection:level_id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups)
+**properties**|no|array|default - null. Properties array ```{"3":{"list":"33,36"}}``` where list is an ID for property [data:collection:id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups), level_id (3) - is a level ID for property tree [data:collection:level_id](https://gist.github.com/stepun/abc58553c1a7c98640dd#list-groups)
 **sppr_id**|no|Int(10)|default - 1. PPR.
 
 ### Example Request
