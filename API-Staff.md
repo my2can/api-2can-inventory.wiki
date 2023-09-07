@@ -4,7 +4,7 @@
 
 ## List staff
 ### Resource URL
-`https://my2can.com/api/v1_staff.json?locale=en_US`
+`https://my2can.com/api/v1_staff.json`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
@@ -18,7 +18,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-GET /api/v1_staff.json?page=0&count=2&timestamp=1474277290 HTTP/1.1
+GET /api/v1_staff.json?page=0&count=2&timestamp=1474277290&locale=en_US HTTP/1.1
 Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
