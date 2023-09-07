@@ -47,13 +47,14 @@ Code|Description
 ####Example error response
 ```JSON
 {
-    "errors": [
+  "status": "fail",
+  "message": "There is no user with entered PUBLIC_KEY. Check the correct PUBLIC_KEY at \"Control panel - API Key\" page.",
+  "errors": [
     {
       "code": "01001",
-      "message": "Пользователя по запрашиваемому PUBLIC_KEY не существует"
+      "message": "There is no user with entered PUBLIC_KEY. Check the correct PUBLIC_KEY at \"Control panel - API Key\" page."
     }
   ],
-  "status": "fail",
-  "message": "Пользователя по запрашиваемому PUBLIC_KEY не существует, проверьте вводимый PUBLIC_KEY на странице "Моя компания""
+  "base_id": null
 }
 ```
