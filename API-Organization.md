@@ -154,6 +154,7 @@ Name|Require|Type|Description
 **external_id**|no|varchar(100)|default = null. External ID.
 **corr_account**|no|varchar(32)|default = null. Correspondent bank account.
 **account_number**|no|varchar(32)|default = null. IBAN or account number.
+**card_loyalty**|no|varchar(20)|default = null. Buyer Loyalty Card.
 
 ### Example Request
 ```
