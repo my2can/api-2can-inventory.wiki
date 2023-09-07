@@ -108,11 +108,23 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-POST /api/v1_clients.json HTTP/1.1
-Host: my2can.com
-token: 15da7169ee5272b97692ff680cab97f5
-Cache-Control: no-cache
-Content-Type: application/x-www-form-urlencoded
+POST {{URL}}/api/v1_clients.json?locale=en_US
+Accept: application/json
+Content-Type: application/json
+token: {{token}}
+
+{
+  "company_name": "Client Name",
+  "company_address": "Client address",
+  "phone": "phone",
+  "description": "description {{document}}",
+  "discount": 10,
+  "city": "Atlanta",
+  "external_id": "EXT_ID",
+  "email": "mail@gmail.com",
+  "vat_number": "191402487",
+  "card_loyalty": "333 111 222"
+}
 
 ```
 ### Example Result
@@ -121,23 +133,24 @@ Content-Type: application/x-www-form-urlencoded
     "status": "success",
     "data": {
         "model": {
-            "id": 25,
-            "phone": "2456",
-            "description": "Прочее",
-            "external_id": "25",
-            "discount": 12,
-            "email": "test@test.com",
-            "birthday": null,
-            "date": "2017-11-07",
-            "time": "14:38:15",
-            "isDel": 0,
-            "card_loyalty": null,
-            "company_type_id": 1,
-            "company_name": "Федор Тяпкин",
-            "company_address": "РФ Москва",
-            "vat_number": 191402487,
-            "timestamp": 1510043895        
-        }
+      "id": 7,
+      "phone": "1694092810",
+      "description": "description",
+      "external_id": "EXT1694092810",
+      "discount": 10,
+      "email": "1694092810@gmail.com",
+      "birthday": null,
+      "date": "2023-09-07",
+      "time": "09:20:11",
+      "isDel": 0,
+      "card_loyalty": "333 111 222",
+      "vat_number": "191402487",
+      "kpp": "",
+      "company_type_id": 1,
+      "company_name": "ClientName1694092810",
+      "company_address": "Client address 1694092810",
+      "timestamp": 1694092811
+    }
     }
 }
 ```
