@@ -24,9 +24,10 @@ device_model|no|varchar(255)|Device description
 PUT /api/v1_ticket.json/ca023c1c244e9bf85310460b96bd2aa8?locale=en_US HTTP/1.1
 Host: my2can.com
 Cache-Control: no-cache
-Content-Type: application/x-www-form-urlencoded
-
-device_id=DD221T78GGH
+Content-Type: application/json
+{
+  "device_id": "DD221T78GGH"
+}
 ```
 ### Example Result
 ```JSON
