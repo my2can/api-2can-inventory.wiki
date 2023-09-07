@@ -104,6 +104,7 @@ Name|Require|Type|Description
 **external_id**|no|varchar(100)|default = null. External ID.
 **email**|no|varchar(100)|default = null. Client’s email.
 **vat_number**|yes|varchar(15)|default = null. Client VAT number.
+**card_loyalty**|yes|varchar(22)|default = null. Buyer Loyalty Card.
 
 ### Example Request
 ```
