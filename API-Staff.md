@@ -4,7 +4,7 @@
 
 ## List staff
 ### Resource URL
-`https://my2can.com/api/v1_staff.json`
+`https://my2can.com/api/v1_staff.json?locale=en_US`
 ### Resource Information
 * Response formats `JSON`
 * Requires authentication? `Yes`
