@@ -22,7 +22,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-GET /api/v1_clients.json/1?action=history HTTP/1.1
+GET /api/v1_clients.json/1?action=history&locale=en_US HTTP/1.1
 Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
@@ -47,7 +47,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-GET /api/v1_clients.json?page=0&count=2&timestamp=1474247810 HTTP/1.1
+GET /api/v1_clients.json?page=0&count=2&timestamp=1474247810&locale=en_US HTTP/1.1
 Host: my2can.com
 token: 15da7169ee5272b97692ff680cab97f5
 Cache-Control: no-cache
@@ -177,7 +177,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-PUT /api/v1_clients.json/26 HTTP/1.1
+PUT /api/v1_clients.json/26?locale=en_US HTTP/1.1
 Host: my2can.com
 token: d033317e6a01108bb1e6053e368e9578
 Cache-Control: no-cache
@@ -211,7 +211,7 @@ Name|Require|Type|Description
 
 ### Example Request
 ```
-PUT /api/v1_clients.json/26?action=setDiscount HTTP/1.1
+PUT /api/v1_clients.json/26?action=setDiscount&locale=en_US HTTP/1.1
 Host: my2can.com
 token: d033317e6a01108bb1e6053e368e9578
 Cache-Control: no-cache
