@@ -194,6 +194,10 @@ Name|Require|Type|Description
 **sppr_id**|no|Int(10)|default - 1. PPR.
 **store_prices**|no|Array()|default = null. Array of values "store_prices": {"1": 10, "2": 20} where "1": 10 is the store ID - 10 is the sale price in this warehouse
 **store_discount_prices**|no|Array()|default = null. Array of values "store_discount_prices": {"1": 9, "2": 19} where "1": 9 is the warehouse ID - 9 is the sale price at a discount in this warehouse
+**type**|no|Int|default = 1. Types product 1 - instock, 2 - services, 4 - Compositions, 8 - Digital product.
+**stock_control**|no|Int|default = 0. 
+**digital_urls**|no|Array()|default = null. Must be filled in for digital product only (type = 8).
+
 
 ### Example Request
 ```
@@ -204,49 +208,53 @@ Cache-Control: no-cache
 Content-Type: application/json
 
 {
-    "vendor": "Луч",
-    "sku": "ad101",
-    "name": "Тoвар 4",
-    "measureId": 101,
-    "measurePID": 125,
-    "measureFactor": 10,
-    "price": 10,
-    "price_p": 20,
-    "picture": "https://sklimages.s3.amazonaws.com/good.png",
-    "external_id": "3388W3",
-    "stnds": 20,
-    "barcode": "7100000000148",
-    "store_prices": {"1": 10, "2": 20},
-    "store_discount_prices": {"1": 9, "2": 19}
+  "name": "Product{{document}}",
+  "measureId": 101,
+  "measurePID": 125,
+  "measureFactor": 10,
+  "sku": "skuProduct{{document}}",
+  "vendor": "Adidas",
+  "price": 25,
+  "price_p": 10,
+  "picture": "https://www.gstatic.com/webp/gallery/1.jpg",
+  "external_id": "3D28F{{document}}",
+  "barcode": "123",
+  "stnds": 20,
+  "category_name": "Shoes",
+  "groups": null,
+  "sppr_id": 1,
+  "store_prices": {"1": 25, "2": 27.5},
+  "store_discount_prices": {"1": 25, "2": 26},
+  "type": 1,
+  "stock_control": 1,
+  "digital_urls": [
+    {
+      "url": "https://www.gstatic.com/webp/gallery/2.jpg",
+      "name": "file1",
+      "size": "86.2kb"
+    },
+    {
+      "url": "https://www.gstatic.com/webp/gallery/3.jpg",
+      "name": "file2",
+      "size": "297kb"
+    }
+  ]
 }
 ```
 
-### Example Request for [snc-sdk-php](https://github.com/stepun/snc-sdk-php)
-```PHP
-$client = new SyncSnc();
-$params = [
-    'vendor' => 'adidas',
-    'sku'    => 'ad101',
-    'name'   => 'Худи',
-    'measureId' => 102,
-    'price'  => 100,
-    'price_p' => 130,
-    'picture' => 'https://sklimages.s3.amazonaws.com/good.png',
-    'groups' => [2 => 927, 4 => 927],
-    'external_id' => "2D0021",
-    'stnds'   => 10,
-    'barcode' => '7100000000148'
-];
-$response = $client->getClient()->postApi('v1_product.json', null, null, $params);
-```
 
 ### Example Result
 ```JSON
 {
-    "status": "success",
-    "data": {
-        "id": 22
-    }
+  "status": "success",
+  "data": {
+    "id": 5,
+    "date": "2023-09-07",
+    "time": "08:23:09",
+    "timestamp": 1694089389
+  },
+  "base_id": 6608,
+  "spd_id": 0
 }
 ```
 
@@ -286,6 +294,9 @@ Name|Require|Type|Description
 **sppr_id**|no|Int(10)|default - 1. PPR.
 **store_prices**|no|Array()|default = null. Array of values "store_prices": {"1": 10, "2": 20} where "1": 10 is the store ID - 10 is the sale price in this warehouse
 **store_discount_prices**|no|Array()|default = null. Array of values "store_discount_prices": {"1": 9, "2": 19} where "1": 9 is the warehouse ID - 9 is the sale price at a discount in this warehouse
+**type**|no|Int|default = 1. Types product 1 - instock, 2 - services, 4 - Compositions, 8 - Digital product.
+**stock_control**|no|Int|default = 0. 
+**digital_urls**|no|Array()|default = null. Must be filled in for digital product only (type = 8).
 
 ### List properties
 Name|Require|Type|Description
@@ -316,11 +327,11 @@ Code|Description
     "errors": [
     {
       "code": "03001",
-      "message": "Не передан список номенлатуры, или формат данных не соответсвует описанию"
+      "message": "List of products is not transmitted, or data format does not match the description."
     }
   ],
   "status": "fail",
-  "message": "Не передан список номенлатуры, или формат данных не соответсвует описанию"
+  "message": "List of products is not transmitted, or data format does not match the description."
 }
 ```
 
