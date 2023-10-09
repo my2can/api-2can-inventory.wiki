@@ -380,6 +380,53 @@ Name|Require|Type|Description
 **count**|yes|double|default - 0. Quantity.
 :new:**currency_id**|no|int|default - national currency. Currency of the order (set by default same as company’s currency)
 
+### Example Request
+```
+POST {{URL}}/api/v1_orders.json?locale=ru_RU
+Accept: application/json
+Content-Type: application/json
+token: {{token}}
+
+{
+  "order_status_id": 4,
+  "susers_id": 4,
+  "description": "70 simbols comment",
+  "sabor_id": 50,
+  "datep": "2023-10-13 09:00:00",
+  "client": {
+    "client_fio": "Оплачен заказ",
+    "email": "ss{{login}}@gmail.com",
+		"phone": "+7 (957) 000-00-00",
+		"address": "Done, Couriers str, 10-10"
+	},
+	"address": "Done, Couriers str, 10-10",
+	"order_discount": 0,
+	"pay_type": 1,
+	"order_payment": 1,
+	"order_payment_create_type" : 1,
+	"order_delivery_type": 2,
+	"sumv": 1000.00,
+  "goods": [
+    {
+      "product_id": 143,
+      "price": 100.00,
+      "price_d": 100.00,
+      "currency": 1,
+      "count": 4,
+      "stnds": 10
+    },
+    {
+      "product_id": 16,
+      "price": 100.00,
+      "price_d": 100.00,
+      "currency": 1,
+      "count": 6,
+      "stnds": 20
+    }
+  ]
+}
+```
+
 ## Update status order
 ### Resource URL
 `https://my2can.com/api/v1_orders.json`
